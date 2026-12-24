@@ -13,11 +13,11 @@ document.addEventListener('DOMContentLoaded', function() {
         const length = commentTextarea.value.length;
         charCountSpan.textContent = length;
         if (length > 700) {
-            charCountSpan.style.color = '#FFC619';
+            charCountSpan.style.color = 'var(--accent-2-text)';
         } else if (length > 750) {
-            charCountSpan.style.color = '#dc3545';
+            charCountSpan.style.color = 'var(--danger)';
         } else {
-            charCountSpan.style.color = '#F69020';
+            charCountSpan.style.color = 'var(--accent-text)';
         }
     }
 
@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', function() {
         );
         
         if (filtered.length === 0) {
-            studentResults.innerHTML = '<div class="student-result-item" style="color: rgba(255,255,255,0.5);">😔 Студенты не найдены</div>';
+            studentResults.innerHTML = '<div class="student-result-item" style="color: var(--text-muted);">😔 Студенты не найдены</div>';
             studentResults.classList.add('active');
             return;
         }

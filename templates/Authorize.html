@@ -1,14 +1,33 @@
 <!-- templates/Authorize.html -->
 {% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal — Вход</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/theme.css' %}">
     <link rel="stylesheet" href="{% static 'css/Authorize.css' %}">
-    <title>Journal</title>
 </head>
 <body>
+    <script>
+        (function() {
+            try {
+                if (localStorage.getItem('theme') === 'light') {
+                    document.body.classList.add('light-theme');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <button id="themeToggle" class="auth-theme-toggle" type="button" aria-label="Переключить тему">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon" style="display: none;"></i>
+    </button>
+
     <div class="page">
         <div class="main">
             <div class="Journal">
@@ -18,11 +37,11 @@
                 <form method="post">
                     {% csrf_token %}
                     <div class="fields_of_Journal">
-                        <input class="username_field" type="text" name="user" placeholder="Логин">
+                        <input class="username_field" type="text" name="user" placeholder="Логин" autocomplete="username">
                         {% if error %}
                             <div class="error-message">{{ error }}</div>
                         {% endif %}
-                        <input class="userpassword_field" type="password" name="password" placeholder="Пароль">
+                        <input class="userpassword_field" type="password" name="password" placeholder="Пароль" autocomplete="current-password">
                     </div>
                     <input class="Login" type="submit" value="Вход">
                     <button class="Forgot_your_password" type="button">Забыли пароль?</button>
@@ -41,7 +60,7 @@
                 <form method="post" action="{% url 'autoriz_remove_password_view' %}">
                     {% csrf_token %}
                     <div class="fields_of_JournalRP">
-                        <input class="useremail_field" type="email" name="email" placeholder="E-mail">
+                        <input class="useremail_field" type="email" name="email" placeholder="E-mail" autocomplete="email">
                     </div>
                     <input class="form_Send" type="submit" value="Отправить">
                     <button class="Return_to_the_login_page" type="button">Вернуться на страницу входа</button>
@@ -55,6 +74,37 @@
             </div>
         </div>
     </div>
+    <script>
+        (function() {
+            var body = document.body;
+            var sunIcon = document.querySelector('#themeToggle .fa-sun');
+            var moonIcon = document.querySelector('#themeToggle .fa-moon');
+            function applyTheme(theme) {
+                if (theme === 'light') {
+                    body.classList.add('light-theme');
+                    if (sunIcon) sunIcon.style.display = 'none';
+                    if (moonIcon) moonIcon.style.display = 'inline-block';
+                } else {
+                    body.classList.remove('light-theme');
+                    if (sunIcon) sunIcon.style.display = 'inline-block';
+                    if (moonIcon) moonIcon.style.display = 'none';
+                }
+            }
+            try {
+                applyTheme(localStorage.getItem('theme') === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                applyTheme('dark');
+            }
+            var toggle = document.getElementById('themeToggle');
+            if (toggle) {
+                toggle.addEventListener('click', function() {
+                    var next = body.classList.contains('light-theme') ? 'dark' : 'light';
+                    try { localStorage.setItem('theme', next); } catch (e) {}
+                    applyTheme(next);
+                });
+            }
+        })();
+    </script>
     <script src="{% static 'js/Authorize.js' %}"></script>
 </body>
 </html>

@@ -11,9 +11,9 @@
 }
 
 .page-title {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -21,10 +21,10 @@
 
 .btn-create {
     padding: 10px 20px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border: none;
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-size: 13px;
     font-weight: 700;
     text-decoration: none;
@@ -37,7 +37,7 @@
 }
 
 .groups-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     overflow: hidden;
 }
@@ -55,22 +55,22 @@
 .groups-table td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .groups-table th {
-    background: #202124;
+    background: var(--surface-2);
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .groups-table tr:hover {
-    background: rgba(246,144,32,0.1);
+    background: var(--accent-soft);
 }
 
 .group-name {
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .actions {
@@ -88,8 +88,8 @@
 }
 
 .btn-edit {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .btn-edit:hover {
@@ -97,8 +97,8 @@
 }
 
 .btn-delete {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .btn-delete:hover {
@@ -106,8 +106,8 @@
 }
 
 .btn-view-students {
-    background: #17a2b8;
-    color: white;
+    background: var(--info-solid);
+    color: var(--on-accent);
 }
 
 .btn-view-students:hover {
@@ -117,7 +117,7 @@
 .empty-row {
     text-align: center;
     padding: 40px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 @media (max-width: 768px) {

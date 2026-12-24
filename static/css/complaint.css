@@ -9,9 +9,9 @@
 }
 
 .page-title {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -19,13 +19,13 @@
 }
 
 .page-subtitle {
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     font-size: 14px;
 }
 
 .warning-banner {
-    background: #202124;
-    border-left: 4px solid #dc3545;
+    background: var(--surface-2);
+    border-left: 4px solid var(--danger);
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -35,22 +35,22 @@
 }
 
 .warning-icon {
-    font-size: 48px;
+    font-size: 34px;
 }
 
 .warning-text h3 {
-    color: #dc3545;
+    color: var(--danger);
     margin-bottom: 5px;
 }
 
 .warning-text p {
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     font-size: 13px;
     margin-bottom: 3px;
 }
 
 .complaint-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 30px;
     margin-bottom: 25px;
@@ -64,16 +64,16 @@
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .form-control {
     width: 100%;
     padding: 12px 16px;
-    background: #202124;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     font-family: inherit;
@@ -81,26 +81,26 @@
 }
 
 .form-control:focus {
-    border-color: #dc3545;
+    border-color: var(--danger);
     box-shadow: 0 0 0 3px rgba(220,53,69,0.2);
 }
 
 .char-counter {
     text-align: right;
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     margin-top: 5px;
 }
 
 .form-tips {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 12px;
     padding: 15px;
     margin-bottom: 20px;
 }
 
 .form-tips h4 {
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 10px;
     font-size: 14px;
 }
@@ -111,7 +111,7 @@
 
 .form-tips li {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 5px;
 }
 
@@ -121,7 +121,7 @@
     gap: 10px;
     margin-bottom: 25px;
     padding: 10px;
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 12px;
 }
 
@@ -133,7 +133,7 @@
 
 .form-check label {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     cursor: pointer;
 }
 
@@ -156,8 +156,8 @@
 }
 
 .btn-submit {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .btn-submit:hover {
@@ -167,22 +167,22 @@
 
 .btn-cancel {
     background: transparent;
-    border: 1px solid rgba(255,255,255,0.2);
-    color: #FFFFFF;
+    border: 1px solid var(--border-strong);
+    color: var(--text-primary);
 }
 
 .btn-cancel:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .info-card {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 20px;
     padding: 20px;
 }
 
 .info-card h3 {
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 15px;
     font-size: 16px;
 }
@@ -193,7 +193,7 @@
 
 .info-card li {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 8px;
 }
 

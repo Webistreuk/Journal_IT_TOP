@@ -9,6 +9,7 @@
 
 {% block content %}
 <div class="settings-container">
+    {% csrf_token %}
     <div class="settings-header">
         <a href="{% url 'chat_list_view' %}" class="back-link">← Назад к чатам</a>
         <h1>Настройки</h1>
@@ -30,4 +31,8 @@
         </div>
     </div>
 </div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/settings.js' %}"></script>
 {% endblock %}

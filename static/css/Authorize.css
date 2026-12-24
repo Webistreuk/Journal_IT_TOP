@@ -1,310 +1,324 @@
+/* ============================================================
+   Journal — страница входа / восстановления пароля
+   ============================================================ */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html,
 body {
-    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: var(--font-sans, 'Inter', 'Segoe UI', sans-serif);
     min-height: 100vh;
+    min-height: 100dvh;
+    padding: 24px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #191B20 0%, #282B32 100%);
+    justify-content: center;
+    background-color: var(--bg-body, #0f1218);
+    background-image:
+        radial-gradient(900px 520px at 12% 8%, rgba(246, 144, 32, 0.16), transparent 60%),
+        radial-gradient(800px 520px at 92% 92%, rgba(234, 66, 42, 0.14), transparent 60%);
+    color: var(--text-primary, #f2f5fa);
 }
 
 .page {
-    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
     position: relative;
-    max-width: 630px;
-    margin-top: 160px;
-    height: 500px;
-    left: 90px;
+    display: flex;
+    justify-content: center;
 }
 
 .main {
-    width: 600px;
-    height: 460px;
+    width: 100%;
 }
 
-.Journal {
+.Journal,
+.Journal_remove_password {
+    position: relative;
+    width: 100%;
     display: block;
-    width: 40px;
-    height: 18px;
-    margin-left: 14px;
-    align-items: center;
-    justify-content: center;
+    background: var(--surface-1, #191d26);
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
+    border-radius: 24px;
+    padding: 36px 32px 28px;
+    box-shadow: var(--shadow-lg, 0 18px 44px rgba(0, 0, 0, 0.38));
+    overflow: hidden;
+    animation: authCardIn 0.45s ease both;
 }
 
-.Journal p {
-    color: #F69020;
-    font-weight: bold;
-    font-size: 55px;
-    text-shadow: 0 0 10px rgba(246,144,32,0.3);
-    line-height: 100%;
-    letter-spacing: 0.3px;
-    margin-left: 117px;
-    margin-bottom: 85px;
-}
-
-.red_line_x {
+.Journal::before,
+.Journal_remove_password::before {
+    content: '';
     position: absolute;
-    width: 440px;
-    height: 16px;
-    background: linear-gradient(90deg, #EA422A, #F69020, #FFC619);
-    top: 100px;
-    left: -2px;
-}
-
-.red_line_y {
-    position: absolute;
-    width: 16.5px;
-    height: 170px;
-    background: linear-gradient(180deg, #EA422A, #F69020, #FFC619);
-    top: 100px;
-    left: -2px;
-}
-
-.fields_of_Journal {
-    width: 380px;
-    height: 48px;
-    margin-top: 20px;
-    margin-left: 15px;
-    align-items: center;
-    justify-content: center;
-}
-
-.username_field {
-    width: 380px;
-    height: 20px;
-    margin-bottom: 9px;
-    border: 0.9px solid rgba(255,255,255,0.2);
-    border-radius: 2px;
-    outline: none;
-    transition: 0.5s;
-    background: #202124;
-    color: #FFFFFF;
-    padding: 2px 4px;
-    font-size: 10px;
-}
-
-.username_field:focus {
-    border: 0.9px solid #F69020;
-    box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
-    transition: 0.5s;
-}
-
-.userpassword_field {
-    width: 380px;
-    height: 20px;
-    border: 0.9px solid rgba(255,255,255,0.2);
-    border-radius: 2px;
-    outline: none;
-    background: #202124;
-    color: #FFFFFF;
-    padding: 2px 4px;
-    font-size: 10px;
-}
-
-.userpassword_field:focus {
-    border: 0.9px solid #F69020;
-    box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
-    transition: 0.5s;
-}
-
-.Login {
-    font-size: 10px;
-    height: 22px;
-    width: 40px;
-    padding: 4px 8px;
-    color: #252121;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
-    border: none;
-    border-radius: 3px;
-    margin-left: 185px;
-    margin-top: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.Login:hover {
-    transform: translateY(-0.75px);
-    box-shadow: 0 2px 8px rgba(246,144,32,0.4);
-    transition: 0.3s;
-}
-
-.Forgot_your_password {
-    width: 150px;
-    font-size: 9px;
-    background: none;
-    border: none;
-    color: #F69020;
-    cursor: pointer;
-    margin-top: 28px;
-    margin-left: 132px;
-    text-decoration: none;
-    transition: 0.35s;
-}
-
-.Forgot_your_password:hover {
-    color: #FFC619;
-    font-weight: bold;
-    font-size: 11px;
-    text-decoration: underline;
-    transition: 0.35s;
-}
-
-.fields_of_Journal input {
-    font-size: 10px;
-    padding: 2px 4px;
+    inset: 0 0 auto 0;
+    height: 4px;
+    background: var(--accent-gradient, linear-gradient(135deg, #ea422a, #f69020, #ffc619));
 }
 
 .Journal_remove_password {
     display: none;
-    width: 40px;
-    height: 18px;
-    margin-left: 14px;
-    align-items: center;
-    justify-content: center;
-    margin-top: 16px;
+    margin-top: 0;
 }
 
+@keyframes authCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.Journal p,
 .Journal_remove_password p {
-    color: #F69020;
-    font-weight: bold;
-    font-size: 55px;
-    text-shadow: 0 0 10px rgba(246,144,32,0.3);
-    line-height: 100%;
-    letter-spacing: 0.3px;
-    margin-left: 117px;
-    margin-bottom: 90px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 10px;
+    background-image: var(--title-gradient, var(--accent-gradient));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
 }
 
+.red_line_x,
 .red_line_x_JRP {
-    position: absolute;
-    width: 440px;
-    height: 16px;
-    background: linear-gradient(90deg, #EA422A, #F69020, #FFC619);
-    top: 116px;
-    left: -2px;
+    position: relative;
+    width: 56px;
+    height: 4px;
+    margin: 0 auto 26px;
+    border-radius: 999px;
+    background: var(--accent-gradient, linear-gradient(90deg, #ea422a, #f69020, #ffc619));
 }
 
+.red_line_y,
 .red_line_y_JRP {
-    position: absolute;
-    width: 16.5px;
-    height: 150px;
-    background: linear-gradient(180deg, #EA422A, #F69020, #FFC619);
-    top: 116px;
-    left: -2px;
+    display: none;
 }
 
+.fields_of_Journal,
 .fields_of_JournalRP {
-    width: 380px;
-    height: 15px;
-    margin-left: 15px;
-    align-items: center;
-    justify-content: center;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
+.username_field,
+.userpassword_field,
 .useremail_field {
-    width: 380px;
-    height: 20px;
-    border: 0.9px solid rgba(255,255,255,0.2);
-    border-radius: 2px;
+    width: 100%;
+    height: 48px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text-primary, #f2f5fa);
+    background: var(--surface-2, #141821);
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
+    border-radius: 12px;
     outline: none;
-    background: #202124;
-    color: #FFFFFF;
-    padding: 2px 4px;
-    font-size: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
+.username_field::placeholder,
+.userpassword_field::placeholder,
+.useremail_field::placeholder {
+    color: var(--text-muted, #8a94a6);
+}
+
+.username_field:hover,
+.userpassword_field:hover,
+.useremail_field:hover {
+    border-color: var(--border-strong, rgba(255, 255, 255, 0.18));
+}
+
+.username_field:focus,
+.userpassword_field:focus,
 .useremail_field:focus {
-    border: 0.9px solid #F69020;
-    box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
-    transition: 0.5s;
+    border-color: var(--accent, #f69020);
+    box-shadow: var(--focus-ring, 0 0 0 3px rgba(246, 144, 32, 0.25));
+    background: var(--surface-1, #191d26);
+}
+
+.fields_of_Journal input,
+.fields_of_JournalRP input {
+    font-size: 14px;
+    padding: 0 16px;
+}
+
+.error-message {
+    position: static;
+    width: 100%;
+    margin: 0;
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--danger-text, #ff8a92);
+    background: var(--danger-soft-bg, rgba(240, 86, 95, 0.14));
+    border: 1px solid rgba(240, 86, 95, 0.3);
+    border-radius: 10px;
+    transition: opacity 0.2s ease;
+}
+
+.Login,
+.form_Send {
+    width: 100%;
+    height: 48px;
+    margin: 18px 0 0;
+    padding: 0 16px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: var(--on-accent-dark, #1b1207);
+    background: var(--accent-gradient, linear-gradient(93deg, #ea422a, #f69020, #ffc619));
+    box-shadow: 0 6px 18px rgba(246, 144, 32, 0.28);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.Login:hover,
+.form_Send:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(246, 144, 32, 0.36);
+    filter: saturate(1.05);
+}
+
+.Login:active,
+.form_Send:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(246, 144, 32, 0.28);
+}
+
+.Forgot_your_password,
+.Return_to_the_login_page {
+    display: block;
+    width: auto;
+    margin: 14px auto 0;
+    padding: 4px 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent-text, #ffa94d);
+    background: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.Forgot_your_password:hover,
+.Return_to_the_login_page:hover {
+    color: var(--accent-text, #ffa94d);
+    background: var(--accent-soft, rgba(246, 144, 32, 0.1));
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
 }
 
 .buttons {
     display: block;
-    margin-bottom: 50px;
-}
-
-.form_Send {
-    font-size: 9px;
-    height: 22px;
-    width: 60px;
-    padding: 4px 4px;
-    color: #252121;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
-    border: none;
-    border-radius: 3px;
-    margin-left: 174px;
-    margin-top: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.form_Send:hover {
-    transform: translateY(-0.75px);
-    box-shadow: 0 2px 8px rgba(246,144,32,0.4);
-    transition: 0.3s;
-}
-
-.Return_to_the_login_page {
-    width: 150px;
-    font-size: 9px;
-    background: none;
-    border: none;
-    color: #F69020;
-    cursor: pointer;
-    text-decoration: none;
-    margin-top: 28px;
-    margin-left: 130px;
-}
-
-.Return_to_the_login_page:hover {
-    color: #FFC619;
-    font-weight: bold;
-    font-size: 11px;
-    text-decoration: underline;
-    transition: 0.35s;
-}
-
-.fields_of_JournalRP input {
-    font-size: 10px;
-    padding: 2px 4px;
-}
-
-.error-message {
-    position: absolute;
-    top: 157px;
-    right: 290px;
-    color: #dc3545;
-    font-size: 9px;
-    text-align: center;
-    padding: 2px;
-    background-color: rgba(220,53,69,0.2);
-    border-radius: 5px;
-    transition: 1s;
 }
 
 .language-switcher {
-    position: relative;
-    bottom: -35px;
-    left: 172px;
-    transform: translateX(-50%);
+    position: static;
+    transform: none;
     display: flex;
-    gap: 15px;
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    justify-content: center;
+    gap: 14px;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.06));
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-muted, #8a94a6);
 }
 
 .language-switcher span {
     cursor: pointer;
-    transition: 0.2s;
+    padding: 2px 4px;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .language-switcher span:hover {
-    color: #F69020;
-    font-weight: bold;
+    color: var(--accent-text, #ffa94d);
+    background: var(--accent-soft, rgba(246, 144, 32, 0.1));
+}
+
+/* Переключатель темы на странице входа */
+.auth-theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+    width: 42px;
+    height: 42px;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--text-primary, #f2f5fa);
+    background: var(--glass-2, rgba(255, 255, 255, 0.07));
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
+    border-radius: 12px;
+    cursor: pointer;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.auth-theme-toggle:hover {
+    background: var(--accent-soft-2, rgba(246, 144, 32, 0.2));
+    border-color: var(--accent-border, rgba(246, 144, 32, 0.3));
+    color: var(--accent-text, #ffa94d);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    .Journal,
+    .Journal_remove_password {
+        padding: 30px 20px 22px;
+        border-radius: 20px;
+    }
+
+    .Journal p,
+    .Journal_remove_password p {
+        font-size: 32px;
+    }
+
+    .auth-theme-toggle {
+        top: 12px;
+        right: 12px;
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
 }

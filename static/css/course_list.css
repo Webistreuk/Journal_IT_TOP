@@ -13,9 +13,9 @@
 }
 
 .page-title {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -23,10 +23,10 @@
 
 .btn-create {
     padding: 10px 20px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border: none;
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-size: 13px;
     font-weight: 700;
     text-decoration: none;
@@ -40,12 +40,12 @@
 
 .courses-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 25px;
 }
 
 .course-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 25px;
     text-align: center;
@@ -65,13 +65,13 @@
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, #EA422A, #F69020, #FFC619);
+    background: var(--accent-gradient-90);
 }
 
 .course-number {
-    font-size: 48px;
+    font-size: 34px;
     font-weight: 700;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -80,7 +80,7 @@
 
 .course-title {
     font-size: 14px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     margin-bottom: 20px;
 }
 
@@ -89,40 +89,44 @@
     justify-content: space-around;
     margin-bottom: 20px;
     padding: 15px 0;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .stat-value {
     display: block;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .stat-label {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .course-actions {
     display: flex;
-    gap: 10px;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .btn-edit, .btn-delete {
-    flex: 1;
-    padding: 8px;
+    width: 100%;
+    padding: 10px 14px;
     border: none;
     border-radius: 40px;
     cursor: pointer;
     font-size: 13px;
+    font-weight: 600;
+    line-height: 1.25;
+    white-space: nowrap;
     transition: all 0.3s;
 }
 
 .btn-edit {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .btn-edit:hover {
@@ -130,8 +134,8 @@
 }
 
 .btn-delete {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .btn-delete:hover {
@@ -141,9 +145,9 @@
 .empty-courses {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     grid-column: 1 / -1;
 }
 
@@ -151,9 +155,9 @@
     display: inline-block;
     margin-top: 15px;
     padding: 10px 20px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
     text-decoration: none;
     font-size: 13px;
     font-weight: 700;

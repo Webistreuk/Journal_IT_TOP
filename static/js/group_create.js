@@ -12,25 +12,25 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!nameInput.value.trim()) {
             hasError = true;
             errorMessage = 'Введите название группы';
-            nameInput.style.borderColor = '#dc3545';
+            nameInput.style.borderColor = 'var(--danger)';
         }
 
         if (!courseSelect.value) {
             hasError = true;
             errorMessage = 'Выберите курс';
-            courseSelect.style.borderColor = '#dc3545';
+            courseSelect.style.borderColor = 'var(--danger)';
         }
 
         if (!directionSelect.value) {
             hasError = true;
             errorMessage = 'Выберите направление';
-            directionSelect.style.borderColor = '#dc3545';
+            directionSelect.style.borderColor = 'var(--danger)';
         }
 
         if (!yearSelect.value) {
             hasError = true;
             errorMessage = 'Выберите учебный год';
-            yearSelect.style.borderColor = '#dc3545';
+            yearSelect.style.borderColor = 'var(--danger)';
         }
 
         if (hasError) {
@@ -42,10 +42,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const inputs = [nameInput, courseSelect, directionSelect, yearSelect];
     inputs.forEach(input => {
         input.addEventListener('input', function() {
-            this.style.borderColor = '#ddd';
+            this.style.borderColor = 'var(--border-strong)';
         });
         input.addEventListener('change', function() {
-            this.style.borderColor = '#ddd';
+            this.style.borderColor = 'var(--border-strong)';
         });
     });
 });

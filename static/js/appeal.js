@@ -9,9 +9,9 @@ document.addEventListener('DOMContentLoaded', function() {
         charCountSpan.textContent = `${length}/500`;
         
         if (length > 500) {
-            charCountSpan.style.color = '#dc3545';
+            charCountSpan.style.color = 'var(--danger)';
         } else {
-            charCountSpan.style.color = '#999';
+            charCountSpan.style.color = 'var(--text-muted)';
         }
     });
 

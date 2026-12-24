@@ -4,7 +4,7 @@
 }
 
 .leaderboard-header {
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     padding: 12px 20px;
     border-radius: 12px 12px 0 0;
     display: flex;
@@ -16,30 +16,32 @@
 
 .header-title h1 {
     margin: 0;
-    color: #252121;
-    font-size: 20px;
+    color: var(--on-accent-dark);
+    font-size: 18px;
     font-weight: 800;
 }
 
 .toggle-btn {
-    background: rgba(37, 33, 33, 0.3);
-    border: 2px solid rgba(37, 33, 33, 0.5);
+    background: var(--on-accent);
+    border: 2px solid var(--on-accent);
     padding: 6px 16px;
     border-radius: 50px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 2px 8px rgba(20, 12, 4, 0.16);
     transition: all 0.3s;
 }
 
 .toggle-btn:hover {
-    background: rgba(37, 33, 33, 0.5);
+    background: var(--on-accent);
     transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(20, 12, 4, 0.24);
 }
 
 .leaderboard-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 0 0 12px 12px;
     overflow: hidden;
     display: none;
@@ -55,8 +57,8 @@
     display: flex;
     gap: 25px;
     padding: 12px 20px;
-    background: #202124;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border-color);
     flex-shrink: 0;
 }
 
@@ -67,14 +69,14 @@
 }
 
 .stat-label {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .stat-value {
     font-size: 16px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .table-wrapper {
@@ -91,12 +93,12 @@
 .leaderboard-table td {
     padding: 10px 12px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .leaderboard-table th {
-    background: #202124;
-    color: #F69020;
+    background: var(--surface-2);
+    color: var(--accent-text);
     font-weight: 700;
     font-size: 12px;
 }
@@ -106,7 +108,7 @@
 }
 
 .leaderboard-table tbody tr:hover {
-    background: rgba(246,144,32,0.15);
+    background: var(--accent-soft-2);
 }
 
 .rank-cell {
@@ -116,46 +118,46 @@
 }
 
 .rank-1 {
-    color: #FFD700;
+    color: var(--gold);
 }
 
 .rank-2 {
-    color: #C0C0C0;
+    color: var(--text-secondary);
 }
 
 .rank-3 {
-    color: #CD7F32;
+    color: var(--bronze);
 }
 
 .student-name {
     font-size: 13px;
     font-weight: 500;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .group-name {
     font-size: 12px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
 }
 
 .topmoney-value {
     font-weight: 800;
-    color: #FFC619;
+    color: var(--accent-2-text);
     font-size: 16px;
 }
 
 .current-user {
-    background: rgba(246,144,32,0.3);
-    border-left: 3px solid #F69020;
+    background: var(--accent-soft-2);
+    border-left: 3px solid var(--accent);
 }
 
 .current-user .student-name {
     font-weight: 800;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .current-user .topmoney-value {
-    color: #FFD700;
+    color: var(--gold);
 }
 
 .pagination {
@@ -165,18 +167,18 @@
     gap: 6px;
     padding: 15px 20px;
     flex-wrap: wrap;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--border-color);
     flex-shrink: 0;
     min-height: 65px;
-    background: #282B32;
+    background: var(--surface-1);
 }
 
 .pagination-btn {
-    background: #202124;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--border-color);
     padding: 6px 12px;
     border-radius: 6px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 12px;
     cursor: pointer;
     transition: all 0.3s;
@@ -185,30 +187,30 @@
 }
 
 .pagination-btn:hover {
-    background: #F69020;
-    border-color: #F69020;
-    color: #252121;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .pagination-btn.active {
-    background: #F69020;
-    border-color: #F69020;
-    color: #252121;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .pagination-btn.disabled {
-    opacity: 0.4;
+    opacity: 0.65;
     cursor: not-allowed;
 }
 
 .pagination-btn.disabled:hover {
-    background: #202124;
-    border-color: rgba(255,255,255,0.1);
-    color: #FFFFFF;
+    background: var(--surface-2);
+    border-color: var(--border-color);
+    color: var(--text-primary);
 }
 
 .pagination-dots {
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     padding: 0 3px;
     font-size: 12px;
 }
@@ -216,7 +218,7 @@
 .empty-state {
     text-align: center;
     padding: 40px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -269,7 +271,7 @@
     }
     
     .student-name {
-        font-size: 11px;
+        font-size: 12px;
     }
     
     .topmoney-value {
@@ -278,7 +280,7 @@
     
     .pagination-btn {
         padding: 5px 10px;
-        font-size: 10px;
+        font-size: 12px;
     }
     
     .leaderboard-card {

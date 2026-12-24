@@ -31,11 +31,24 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
+    function applyTheme(theme) {
+        const isLight = theme === 'light';
+        document.body.classList.toggle('light-theme', isLight);
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        const sunIcon = document.querySelector('#themeToggle .fa-sun');
+        const moonIcon = document.querySelector('#themeToggle .fa-moon');
+        if (sunIcon) sunIcon.style.display = isLight ? 'none' : 'inline-block';
+        if (moonIcon) moonIcon.style.display = isLight ? 'inline-block' : 'none';
+        if (darkModeSwitch) darkModeSwitch.checked = !isLight;
+    }
+
+    function currentTheme() {
+        return document.body.classList.contains('light-theme') ? 'light' : 'dark';
+    }
+
     if (darkModeBtn) {
         darkModeBtn.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
-            if (darkModeSwitch) darkModeSwitch.checked = document.body.classList.contains('dark-mode');
+            applyTheme(currentTheme() === 'light' ? 'dark' : 'light');
         });
     }
 
@@ -45,6 +58,10 @@ document.addEventListener('DOMContentLoaded', function() {
             localStorage.setItem('noAnimations', document.body.classList.contains('no-animations'));
             if (animationsSwitch) animationsSwitch.checked = document.body.classList.contains('no-animations');
         });
+    }
+
+    if (localStorage.getItem('noAnimations') === 'true') {
+        document.body.classList.add('no-animations');
     }
 
     if (switchVersionBtn) {
@@ -114,15 +131,16 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     if (darkModeSwitch) {
-        darkModeSwitch.checked = localStorage.getItem('darkMode') === 'true';
+        darkModeSwitch.checked = currentTheme() !== 'light';
         darkModeSwitch.addEventListener('change', function() {
-            document.body.classList.toggle('dark-mode', this.checked);
-            localStorage.setItem('darkMode', this.checked);
+            applyTheme(this.checked ? 'dark' : 'light');
         });
     }
 
     if (animationsSwitch) {
-        animationsSwitch.checked = localStorage.getItem('noAnimations') === 'true';
+        const noAnimations = localStorage.getItem('noAnimations') === 'true';
+        document.body.classList.toggle('no-animations', noAnimations);
+        animationsSwitch.checked = noAnimations;
         animationsSwitch.addEventListener('change', function() {
             document.body.classList.toggle('no-animations', this.checked);
             localStorage.setItem('noAnimations', this.checked);

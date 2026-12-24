@@ -5,127 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Journal - {% block title %}{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="{% static 'css/main.css' %}">
     {% block extra_css %}{% endblock %}
-    <style>
-        .header-content {
-            justify-content: space-between !important;
-        }
-        
-        .header-left {
-            margin-left: -30px !important;
-        }
-        
-        .user-info {
-            margin-right: -30px !important;
-        }
-        
-        body {
-            padding-top: 80px !important;
-        }
-        
-        .container {
-            margin-top: 0 !important;
-        }
-        
-        .nav-menu {
-            position: fixed;
-            top: 80px;
-            left: -320px;
-            width: 300px;
-            height: calc(100vh - 80px);
-            background: #282B32;
-            padding: 20px 0;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 999;
-            overflow-y: auto;
-            transition: left 0.3s ease;
-            box-shadow: 2px 0 20px rgba(0,0,0,0.3);
-        }
-        
-        .nav-menu.show {
-            left: 0;
-        }
-        
-        .nav-menu a {
-            color: #ffffff;
-            text-decoration: none;
-            padding: 10px 20px;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            font-size: 14px;
-            transition: all 0.3s;
-        }
-        
-        .nav-menu a:hover {
-            background: #F69020;
-            color: #252121;
-            padding-left: 30px;
-        }
-        
-        .nav-hover-area {
-            position: fixed;
-            top: 80px;
-            left: 0;
-            width: 25px;
-            height: calc(100vh - 80px);
-            z-index: 998;
-            cursor: pointer;
-        }
-        
-        body.light-theme .nav-menu {
-            background: #ffffff;
-        }
-        
-        body.light-theme .nav-menu a {
-            color: #212529;
-            border-bottom-color: #f0f0f0;
-        }
-        
-        body.light-theme .nav-menu a:hover {
-            background: #F69020;
-            color: #ffffff;
-        }
-        
-        @media (max-width: 768px) {
-            .header-left {
-                margin-left: -15px !important;
-            }
-            
-            .user-info {
-                margin-right: -15px !important;
-            }
-            
-            body {
-                padding-top: 65px !important;
-            }
-            
-            .nav-menu {
-                top: 65px;
-                width: 85%;
-                height: calc(100vh - 65px);
-                left: -85%;
-            }
-            
-            .nav-hover-area {
-                top: 65px;
-                height: calc(100vh - 65px);
-            }
-            
-            .nav-menu a {
-                padding: 8px 16px;
-                font-size: 13px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="{% static 'css/theme.css' %}">
 </head>
 <body>
+    <script>
+        (function() {
+            try {
+                if (localStorage.getItem('theme') === 'light') {
+                    document.body.classList.add('light-theme');
+                }
+                if (localStorage.getItem('noAnimations') === 'true') {
+                    document.body.classList.add('no-animations');
+                }
+            } catch (e) {}
+        })();
+    </script>
     <header class="header">
         <div class="header-content">
             <div class="header-left">
-                <button id="themeToggle" class="theme-toggle-btn">
+                <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Переключить тему">
                     <i class="fas fa-sun"></i>
                     <i class="fas fa-moon" style="display: none;"></i>
                 </button>
@@ -263,6 +167,10 @@
                 localStorage.setItem('theme', 'light');
                 sunIcon.style.display = 'none';
                 moonIcon.style.display = 'inline-block';
+            }
+            const darkModeSwitch = document.getElementById('darkModeSwitch');
+            if (darkModeSwitch) {
+                darkModeSwitch.checked = !body.classList.contains('light-theme');
             }
         });
 

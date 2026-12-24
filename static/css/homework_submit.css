@@ -4,7 +4,7 @@
 }
 
 .homework-info {
-    background: #202124;
+    background: var(--surface-2);
     padding: 20px;
     border-radius: 20px;
     margin-bottom: 25px;
@@ -16,25 +16,25 @@
 
 .info-label {
     font-weight: 600;
-    color: #F69020;
+    color: var(--accent-text);
     display: inline-block;
     width: 180px;
 }
 
 .info-value {
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .comment-box {
-    background: #191B20;
+    background: var(--surface-inset);
     padding: 12px;
     border-radius: 12px;
     margin-top: 8px;
-    color: rgba(255,255,255,0.8);
+    color: var(--text-secondary);
 }
 
 .file-link {
-    color: #F69020;
+    color: var(--accent-text);
     text-decoration: none;
 }
 
@@ -50,22 +50,22 @@
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .form-control {
     width: 100%;
     padding: 12px 16px;
-    background: #202124;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
 }
 
 .form-control:focus {
-    border-color: #F69020;
+    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(246,144,32,0.2);
 }
 
@@ -87,7 +87,7 @@ textarea.form-control {
     display: block;
     margin-top: 5px;
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .form-actions {
@@ -100,16 +100,16 @@ textarea.form-control {
     display: inline-block;
     padding: 12px 24px;
     background: transparent;
-    border: 1px solid rgba(255,255,255,0.2);
+    border: 1px solid var(--border-strong);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     text-decoration: none;
     text-align: center;
     transition: all 0.3s;
 }
 
 .btn-cancel:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 @media (max-width: 768px) {

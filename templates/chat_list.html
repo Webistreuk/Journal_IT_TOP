@@ -170,7 +170,7 @@
                     <span>
                         {% if date_group.grouper == today %}Сегодня
                         {% elif date_group.grouper == yesterday %}Вчера
-                        {% else %}{{ date_group.grouper|date:"d F Y" }}{% endif %}
+                        {% else %}{{ date_group.list.0.created_at|date:"j E Y" }}{% endif %}
                     </span>
                 </div>
                 {% for msg in date_group.list %}

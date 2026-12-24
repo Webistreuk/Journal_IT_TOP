@@ -13,9 +13,9 @@
 }
 
 .page-title {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -24,13 +24,13 @@
 .total-rewards {
     text-align: center;
     padding: 10px 20px;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
 }
 
 .total-count {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 700;
     display: block;
 }
@@ -47,7 +47,7 @@
 }
 
 .stat-card {
-    background: #282B32;
+    background: var(--surface-1);
     padding: 20px;
     border-radius: 20px;
     display: flex;
@@ -56,7 +56,7 @@
 }
 
 .stat-icon {
-    font-size: 36px;
+    font-size: 28px;
 }
 
 .stat-info {
@@ -64,14 +64,14 @@
 }
 
 .stat-value {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .stat-label {
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .rewards-list {
@@ -82,7 +82,7 @@
 }
 
 .reward-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -96,7 +96,7 @@
 }
 
 .reward-icon {
-    font-size: 48px;
+    font-size: 34px;
 }
 
 .reward-info {
@@ -106,19 +106,19 @@
 .reward-name {
     font-size: 18px;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
     margin-bottom: 5px;
 }
 
 .reward-description {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 8px;
 }
 
 .reward-date {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .reward-bonus {
@@ -126,13 +126,13 @@
 }
 
 .bonus-coins {
-    color: #FFC619;
+    color: var(--accent-2-text);
     font-weight: 700;
     font-size: 14px;
 }
 
 .bonus-gems {
-    color: #17a2b8;
+    color: var(--info);
     font-weight: 700;
     font-size: 14px;
     margin-top: 5px;
@@ -141,18 +141,18 @@
 .empty-rewards {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
 }
 
 .empty-icon {
-    font-size: 64px;
+    font-size: 34px;
     margin-bottom: 20px;
     opacity: 0.5;
 }
 
 .empty-rewards p {
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     font-size: 16px;
 }
 
@@ -162,13 +162,13 @@
 }
 
 .info-box {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 20px;
     padding: 20px;
 }
 
 .info-box h4 {
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 15px;
     font-size: 16px;
 }
@@ -179,7 +179,7 @@
 
 .info-box li {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 8px;
 }
 

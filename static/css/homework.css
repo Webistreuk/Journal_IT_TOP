@@ -8,11 +8,11 @@
 }
 
 .section-title {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 700;
     margin-bottom: 20px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #F69020;
+    border-bottom: 2px solid var(--accent);
     display: flex;
     align-items: center;
     gap: 10px;
@@ -20,10 +20,10 @@
 
 .section-title .count {
     font-size: 14px;
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
     padding: 2px 10px;
     border-radius: 20px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
 }
 
 .homework-grid {
@@ -34,7 +34,7 @@
 }
 
 .homework-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 16px;
     padding: 20px;
     position: relative;
@@ -45,41 +45,41 @@
 
 .homework-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 25px rgba(var(--shadow-rgb), 0.3);
 }
 
 .homework-card.pending {
-    border-left-color: #2196F3;
+    border-left-color: var(--blue);
 }
 
 .homework-card.expired {
-    border-left-color: #dc3545;
+    border-left-color: var(--danger);
 }
 
 .homework-card.on-check {
-    border-left-color: #FFC619;
+    border-left-color: var(--accent-2);
 }
 
 .homework-card.checked {
-    border-left-color: #28a745;
+    border-left-color: var(--success);
 }
 
 .homework-card.submitted {
-    border-left-color: #9C27B0;
+    border-left-color: var(--purple);
 }
 
 .card-subject {
     font-size: 18px;
     font-weight: 700;
     margin-bottom: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     padding-right: 50px;
 }
 
 .card-info {
     margin-bottom: 10px;
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -87,13 +87,13 @@
 
 .card-info i {
     width: 20px;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .card-deadline {
     margin-top: 12px;
     padding-top: 12px;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--border-color);
     font-size: 12px;
     display: flex;
     justify-content: space-between;
@@ -101,39 +101,39 @@
 }
 
 .deadline-date {
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .deadline-badge {
     padding: 4px 10px;
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
 }
 
 .deadline-badge.pending {
-    background: #2196F3;
-    color: white;
+    background: var(--blue-solid);
+    color: var(--on-accent);
 }
 
 .deadline-badge.expired {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .deadline-badge.on-check {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .deadline-badge.checked {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .deadline-badge.submitted {
-    background: #9C27B0;
-    color: white;
+    background: var(--purple-solid);
+    color: var(--on-accent);
 }
 
 .card-grade {
@@ -142,20 +142,20 @@
     right: 20px;
     width: 45px;
     height: 45px;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 800;
-    color: #252121;
+    color: var(--on-accent-dark);
 }
 
 .btn-show-more {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    color: #FFFFFF;
+    background: var(--glass-1);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
     padding: 12px 30px;
     border-radius: 40px;
     font-size: 14px;
@@ -167,17 +167,17 @@
 }
 
 .btn-show-more:hover {
-    background: #F69020;
-    border-color: #F69020;
+    background: var(--accent);
+    border-color: var(--accent);
     transform: translateY(-2px);
 }
 
 .empty-state {
     text-align: center;
     padding: 40px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 @media (max-width: 768px) {

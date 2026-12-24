@@ -3,14 +3,14 @@ document.addEventListener('DOMContentLoaded', function() {
     
     submissionItems.forEach(item => {
         item.addEventListener('mouseenter', function() {
-            this.style.backgroundColor = '#f8f9fa';
+            this.style.backgroundColor = 'var(--surface-2)';
         });
         
         item.addEventListener('mouseleave', function() {
             if (!this.classList.contains('unchecked')) {
                 this.style.backgroundColor = '';
             } else {
-                this.style.backgroundColor = '#fff8e1';
+                this.style.backgroundColor = 'var(--warning-soft-bg)';
             }
         });
     });

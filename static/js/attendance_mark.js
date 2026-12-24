@@ -101,8 +101,8 @@ function checkExpiredPairs() {
                         var statusSpan = pairElement.querySelector('.status-badge');
                         statusSpan.className = 'status-badge missed';
                         statusSpan.innerHTML = '❌ Не проведена';
-                        pairElement.style.borderLeftColor = '#dc3545';
-                        pairElement.style.background = '#2a1e1e';
+                        pairElement.style.borderLeftColor = 'var(--danger)';
+                        pairElement.style.background = 'var(--danger-soft-bg)';
                         
                         var button = pairElement.querySelector('.btn-mark');
                         button.disabled = false;
@@ -518,8 +518,8 @@ function markPairAsCompleted(pairId) {
         var statusSpan = pairElement.querySelector('.status-badge');
         statusSpan.className = 'status-badge completed';
         statusSpan.innerHTML = '✅ Проведена';
-        pairElement.style.borderLeftColor = '#28a745';
-        pairElement.style.background = '#1e2a1e';
+        pairElement.style.borderLeftColor = 'var(--success)';
+        pairElement.style.background = 'var(--success-soft-bg)';
         
         var button = pairElement.querySelector('.btn-mark');
         button.disabled = false;
@@ -555,11 +555,11 @@ function showToast(message, type) {
     toast.style.fontWeight = '600';
     toast.style.animation = 'slideIn 0.3s ease';
     if (type === 'success') {
-        toast.style.background = '#28a745';
-        toast.style.color = 'white';
+        toast.style.background = 'var(--success-solid)';
+        toast.style.color = 'var(--on-accent)';
     } else if (type === 'error') {
-        toast.style.background = '#dc3545';
-        toast.style.color = 'white';
+        toast.style.background = 'var(--danger-solid)';
+        toast.style.color = 'var(--on-accent)';
     }
     document.body.appendChild(toast);
     setTimeout(function() { toast.remove(); }, 3000);

@@ -4,7 +4,7 @@
 }
 
 .card-header {
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     padding: 20px 25px;
     display: flex;
     justify-content: space-between;
@@ -13,24 +13,24 @@
 }
 
 .card-title {
-    font-size: 22px;
+    font-size: 19px;
     font-weight: 700;
-    color: #252121;
+    color: var(--on-accent-dark);
     margin: 0;
 }
 
 .student-badge {
-    background: rgba(37,33,33,0.2);
+    background: var(--on-accent-overlay);
     padding: 6px 16px;
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-size: 14px;
     font-weight: 600;
 }
 
 .homework-info, .assignment-info, .student-work {
     padding: 20px 25px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .info-row {
@@ -41,31 +41,31 @@
     display: inline-block;
     width: 150px;
     font-weight: 600;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .info-value {
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .assignment-title, .work-title {
     font-weight: 700;
     font-size: 16px;
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 12px;
 }
 
 .assignment-comment, .work-comment {
-    background: #202124;
+    background: var(--surface-2);
     padding: 15px;
     border-radius: 12px;
     margin: 10px 0;
-    color: rgba(255,255,255,0.8);
+    color: var(--text-secondary);
 }
 
 .comment-label {
     display: block;
-    color: #F69020;
+    color: var(--accent-text);
     font-weight: 600;
     margin-bottom: 8px;
 }
@@ -73,7 +73,7 @@
 .work-file-link, .file-link {
     display: inline-block;
     margin-top: 10px;
-    color: #F69020;
+    color: var(--accent-text);
     text-decoration: none;
     font-weight: 600;
 }
@@ -94,35 +94,35 @@
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .required {
     font-size: 12px;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .hint {
     display: block;
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
     margin-top: 5px;
 }
 
 .form-control {
     width: 100%;
     padding: 12px 16px;
-    background: #202124;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     transition: all 0.3s;
 }
 
 .form-control:focus {
-    border-color: #F69020;
+    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(246,144,32,0.2);
 }
 
@@ -135,7 +135,7 @@ textarea.form-control {
     padding: 20px 25px;
     display: flex;
     gap: 15px;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid var(--border-color);
 }
 
 .btn-save, .btn-back {
@@ -150,8 +150,8 @@ textarea.form-control {
 }
 
 .btn-save {
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
-    color: #252121;
+    background: var(--accent-gradient);
+    color: var(--on-accent-dark);
 }
 
 .btn-save:hover {
@@ -160,13 +160,13 @@ textarea.form-control {
 }
 
 .btn-back {
-    background: #202124;
-    color: #FFFFFF;
+    background: var(--surface-2);
+    color: var(--text-primary);
     text-align: center;
 }
 
 .btn-back:hover {
-    background: #2a2e38;
+    background: var(--surface-3);
     transform: translateY(-2px);
 }
 
@@ -176,7 +176,7 @@ textarea.form-control {
     right: 30px;
     padding: 12px 24px;
     border-radius: 12px;
-    color: white;
+    color: var(--text-primary);
     font-size: 14px;
     font-weight: 600;
     z-index: 1000;
@@ -191,16 +191,16 @@ textarea.form-control {
 }
 
 .toast-notification.success {
-    background: #28a745;
+    background: var(--success-solid);
 }
 
 .toast-notification.error {
-    background: #dc3545;
+    background: var(--danger-solid);
 }
 
 .toast-notification.warning {
-    background: #ffc107;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 @media (max-width: 768px) {

@@ -11,21 +11,21 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!fileInput.files.length) {
             hasError = true;
             errorMessage = 'Пожалуйста, выберите файл с работой';
-            fileInput.style.borderColor = '#dc3545';
+            fileInput.style.borderColor = 'var(--danger)';
         } else {
             const file = fileInput.files[0];
             const maxSize = 10 * 1024 * 1024;
             if (file.size > maxSize) {
                 hasError = true;
                 errorMessage = 'Файл не должен превышать 10MB';
-                fileInput.style.borderColor = '#dc3545';
+                fileInput.style.borderColor = 'var(--danger)';
             }
         }
 
         if (timeWorkInput.value && parseInt(timeWorkInput.value) < 0) {
             hasError = true;
             errorMessage = 'Время выполнения не может быть отрицательным';
-            timeWorkInput.style.borderColor = '#dc3545';
+            timeWorkInput.style.borderColor = 'var(--danger)';
         }
 
         if (hasError) {
@@ -35,10 +35,10 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     fileInput.addEventListener('change', function() {
-        this.style.borderColor = '#ddd';
+        this.style.borderColor = 'var(--border-strong)';
     });
 
     timeWorkInput.addEventListener('input', function() {
-        this.style.borderColor = '#ddd';
+        this.style.borderColor = 'var(--border-strong)';
     });
 });

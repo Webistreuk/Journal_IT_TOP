@@ -22,15 +22,15 @@ document.addEventListener('DOMContentLoaded', function() {
     gradeInput.addEventListener('blur', function() {
         validateAndFixGrade();
         if (gradeInput.value === '') {
-            gradeInput.style.borderColor = '#dc3545';
+            gradeInput.style.borderColor = 'var(--danger)';
         } else {
-            gradeInput.style.borderColor = '#28a745';
+            gradeInput.style.borderColor = 'var(--success)';
         }
     });
 
     gradeInput.addEventListener('input', function() {
         if (gradeInput.value !== '') {
-            gradeInput.style.borderColor = '#ddd';
+            gradeInput.style.borderColor = 'var(--border-strong)';
         }
     });
 
@@ -41,10 +41,10 @@ document.addEventListener('DOMContentLoaded', function() {
         
         if (gradeInput.value === '') {
             hasError = true;
-            gradeInput.style.borderColor = '#dc3545';
+            gradeInput.style.borderColor = 'var(--danger)';
             showToast('Пожалуйста, выставьте оценку!', 'error');
         } else {
-            gradeInput.style.borderColor = '#28a745';
+            gradeInput.style.borderColor = 'var(--success)';
         }
         
         if (hasError) {

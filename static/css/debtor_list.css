@@ -13,9 +13,9 @@
 }
 
 .page-title {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -34,17 +34,17 @@
 }
 
 .total-debt {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .debtor-count {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .debtors-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     overflow: hidden;
 }
@@ -53,17 +53,17 @@
     display: flex;
     gap: 15px;
     padding: 20px;
-    background: #202124;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border-color);
     flex-wrap: wrap;
 }
 
 .search-input, .group-filter {
     padding: 10px 15px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
 }
@@ -79,7 +79,7 @@
 }
 
 .search-input:focus, .group-filter:focus {
-    border-color: #F69020;
+    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(246,144,32,0.2);
 }
 
@@ -96,26 +96,26 @@
 .debtors-table td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .debtors-table th {
-    background: #202124;
+    background: var(--surface-2);
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .debtors-table tr:hover {
-    background: rgba(246,144,32,0.1);
+    background: var(--accent-soft);
 }
 
 .debt-amount {
-    color: #dc3545;
+    color: var(--danger);
     font-weight: 700;
 }
 
 .overdue {
-    color: #dc3545;
+    color: var(--danger);
     font-weight: 700;
 }
 
@@ -128,13 +128,13 @@
 }
 
 .status-paid {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .status-unpaid {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .actions {
@@ -152,8 +152,8 @@
 }
 
 .btn-notify {
-    background: #17a2b8;
-    color: white;
+    background: var(--info-solid);
+    color: var(--on-accent);
 }
 
 .btn-notify:hover {
@@ -161,8 +161,8 @@
 }
 
 .btn-mark-paid {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .btn-mark-paid:hover:not(:disabled) {
@@ -170,14 +170,14 @@
 }
 
 .btn-mark-paid:disabled {
-    background: #6c757d;
+    background: var(--neutral);
     cursor: not-allowed;
 }
 
 .empty-row {
     text-align: center;
     padding: 40px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 @media (max-width: 768px) {

@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="{% static 'css/materials.css' %}">
 <style>
     .groups-selection {
-        background: #202124;
+        background: var(--surface-2);
         border-radius: 16px;
         padding: 15px;
         margin-top: 10px;
@@ -23,16 +23,16 @@
     .groups-search input {
         width: 100%;
         padding: 10px 15px 10px 40px;
-        background: #282B32;
-        border: 1px solid rgba(255,255,255,0.1);
+        background: var(--surface-1);
+        border: 1px solid var(--border-color);
         border-radius: 30px;
-        color: #FFFFFF;
+        color: var(--text-primary);
         font-size: 13px;
         outline: none;
     }
     
     .groups-search input:focus {
-        border-color: #F69020;
+        border-color: var(--accent);
     }
     
     .groups-search .search-icon-small {
@@ -41,7 +41,7 @@
         top: 50%;
         transform: translateY(-50%);
         font-size: 14px;
-        color: #F69020;
+        color: var(--accent-text);
     }
     
     .group-checkbox-item {
@@ -55,7 +55,7 @@
     }
     
     .group-checkbox-item:hover {
-        background: rgba(246,144,32,0.1);
+        background: var(--accent-soft);
     }
     
     .group-checkbox-item input {
@@ -63,7 +63,7 @@
         height: 18px;
         margin-right: 12px;
         cursor: pointer;
-        accent-color: #F69020;
+        accent-color: var(--accent-text);
     }
     
     .group-checkbox-item label {
@@ -75,19 +75,19 @@
     }
     
     .group-checkbox-item .group-badge {
-        font-size: 11px;
-        color: #F69020;
-        background: rgba(246,144,32,0.15);
+        font-size: 12px;
+        color: var(--accent-text);
+        background: var(--accent-soft-2);
         padding: 2px 8px;
         border-radius: 20px;
     }
     
     .select-all-btn {
         padding: 8px 16px;
-        background: rgba(255,255,255,0.05);
-        border: 1px solid rgba(255,255,255,0.1);
+        background: var(--glass-1);
+        border: 1px solid var(--border-color);
         border-radius: 30px;
-        color: #FFFFFF;
+        color: var(--text-primary);
         font-size: 12px;
         cursor: pointer;
         transition: all 0.3s;
@@ -96,16 +96,16 @@
     }
     
     .select-all-btn:hover {
-        background: #F69020;
-        color: #252121;
+        background: var(--accent);
+        color: var(--on-accent-dark);
     }
     
     .selected-count {
         font-size: 12px;
-        color: #F69020;
+        color: var(--accent-text);
         margin-top: 10px;
         padding-top: 10px;
-        border-top: 1px solid rgba(255,255,255,0.1);
+        border-top: 1px solid var(--border-color);
         text-align: right;
     }
     

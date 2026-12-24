@@ -8,9 +8,9 @@
 }
 
 .page-title {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -25,7 +25,7 @@
 }
 
 .stat-item {
-    background: #282B32;
+    background: var(--surface-1);
     padding: 15px 25px;
     border-radius: 20px;
     text-align: center;
@@ -33,50 +33,50 @@
 }
 
 .stat-item.present {
-    border-bottom: 3px solid #28a745;
+    border-bottom: 3px solid var(--success);
 }
 
 .stat-item.late {
-    border-bottom: 3px solid #FFC619;
+    border-bottom: 3px solid var(--accent-2);
 }
 
 .stat-item.absent {
-    border-bottom: 3px solid #dc3545;
+    border-bottom: 3px solid var(--danger);
 }
 
 .stat-item.total {
-    border-bottom: 3px solid #F69020;
+    border-bottom: 3px solid var(--accent);
 }
 
 .stat-count {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 700;
     display: block;
 }
 
 .stat-item.present .stat-count {
-    color: #28a745;
+    color: var(--success);
 }
 
 .stat-item.late .stat-count {
-    color: #FFC619;
+    color: var(--accent-2-text);
 }
 
 .stat-item.absent .stat-count {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 .stat-item.total .stat-count {
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .stat-label {
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .attendance-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     overflow: hidden;
 }
@@ -85,17 +85,17 @@
     display: flex;
     gap: 15px;
     padding: 20px;
-    background: #202124;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border-color);
     flex-wrap: wrap;
 }
 
 .search-input, .status-filter, .subject-filter, .reset-btn {
     padding: 10px 15px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
 }
@@ -116,8 +116,8 @@
 }
 
 .reset-btn:hover {
-    background: #F69020;
-    border-color: #F69020;
+    background: var(--accent);
+    border-color: var(--accent);
 }
 
 .table-wrapper {
@@ -133,17 +133,17 @@
 .attendance-table td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .attendance-table th {
-    background: #202124;
+    background: var(--surface-2);
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .attendance-table tbody tr:hover {
-    background: rgba(246,144,32,0.1);
+    background: var(--accent-soft);
 }
 
 .status-badge {
@@ -155,34 +155,34 @@
 }
 
 .status-badge.presence {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .status-badge.late {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .status-badge.absence {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .empty-row {
     text-align: center;
     padding: 40px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .search-input {
     flex: 1;
     min-width: 200px;
     padding: 10px 15px 10px 35px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23F69020' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E");

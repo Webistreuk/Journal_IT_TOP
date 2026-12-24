@@ -2359,6 +2359,27 @@ def api_user_profile(request, user_id):
     
     return JsonResponse(data)
 
+def api_user_profile_self(request):
+    if 'user_id' not in request.session:
+        return JsonResponse({'error': 'unauthorized'}, status=401)
+    return api_user_profile(request, request.session['user_id'])
+
+def api_update_user(request):
+    if request.method != 'POST' or 'user_id' not in request.session:
+        return JsonResponse({'error': 'unauthorized'}, status=401)
+
+    user = Autoriz.objects.get(id=request.session['user_id'])
+    try:
+        data = json.loads(request.body or '{}')
+    except (ValueError, TypeError):
+        return JsonResponse({'error': 'invalid json'}, status=400)
+
+    if 'hide_phone' in data:
+        user.hide_phone = bool(data['hide_phone'])
+        user.save(update_fields=['hide_phone'])
+
+    return JsonResponse({'success': True, 'hide_phone': user.hide_phone})
+
 def api_chat_participant(request, chat_id):
     if 'user_id' not in request.session:
         return JsonResponse({'error': 'unauthorized'}, status=401)

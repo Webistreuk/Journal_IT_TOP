@@ -9,16 +9,16 @@
 
 body {
     font-family: 'Inter', 'Muller', 'Segoe UI', sans-serif;
-    background: #191B20;
-    color: #FFFFFF;
+    background: var(--bg-body);
+    color: var(--text-primary);
 }
 
 /* ============================================
    HEADER & NAVIGATION (Шапка сайта)
    ============================================ */
 .header {
-    background: #282B32;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    background: var(--surface-1);
+    box-shadow: 0 4px 20px rgba(var(--shadow-rgb), 0.3);
     position: fixed;
     top: 0;
     left: 0;
@@ -50,7 +50,7 @@ body {
     background: none;
     border: none;
     cursor: pointer;
-    font-size: 28px;
+    font-size: 23px;
     width: 44px;
     height: 44px;
     border-radius: 50%;
@@ -58,21 +58,21 @@ body {
     align-items: center;
     justify-content: center;
     transition: all 0.3s;
-    color: #FFFFFF;
+    color: var(--text-primary);
     flex-shrink: 0;
     margin-left: -110px;
 }
 
 .theme-toggle-btn:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
     transform: scale(1.05);
 }
 
 /* Логотип Journal - по центру */
 .logo {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -84,8 +84,8 @@ body {
 
 /* Кнопка "Развернуть навигационную панель" (гамбургер) */
 .nav-toggle-btn {
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
+    background: var(--glass-2);
+    border: 1px solid var(--border-strong);
     cursor: pointer;
     width: 44px;
     height: 44px;
@@ -100,8 +100,8 @@ body {
 }
 
 .nav-toggle-btn:hover {
-    background: rgba(246,144,32,0.2);
-    border-color: #F69020;
+    background: var(--accent-soft-2);
+    border-color: var(--accent);
     transform: scale(1.02);
 }
 
@@ -109,13 +109,13 @@ body {
     display: block;
     width: 22px;
     height: 2px;
-    background: #FFFFFF;
+    background: var(--surface-1);
     border-radius: 2px;
     transition: all 0.3s;
 }
 
 .nav-toggle-btn:hover span {
-    background: #F69020;
+    background: var(--accent);
 }
 
 /* Анимация открытия меню (крестик) */
@@ -138,14 +138,14 @@ body {
     left: -320px;
     width: 300px;
     height: calc(100vh - 80px);
-    background: #282B32;
+    background: var(--surface-1);
     padding: 20px 0;
     margin: 0;
     display: flex;
     flex-direction: column;
     z-index: 999;
     overflow-y: auto;
-    box-shadow: 2px 0 20px rgba(0,0,0,0.3);
+    box-shadow: 2px 0 20px rgba(var(--shadow-rgb), 0.3);
     transition: left 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
 }
 
@@ -162,10 +162,10 @@ body {
 
 /* Стили для пунктов меню */
 .nav-menu a {
-    color: #ffffff;
+    color: var(--text-primary);
     text-decoration: none;
     padding: 10px 20px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
     font-size: 14px;
     transition: background 0.2s ease, color 0.2s ease;
 }
@@ -176,8 +176,8 @@ body {
 }
 
 .nav-menu a:hover {
-    background: #F69020;
-    color: #252121;
+    background: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .nav-menu a:last-child {
@@ -212,7 +212,7 @@ body {
     align-items: center;
     gap: 12px;
     flex-shrink: 0;
-    background: rgba(255,255,255,0.05);
+    background: var(--glass-1);
     padding: 5px 16px 5px 12px;
     border-radius: 60px;
     position: absolute;
@@ -222,7 +222,7 @@ body {
 }
 
 .user-info:hover {
-    background: rgba(255,255,255,0.08);
+    background: var(--glass-2);
 }
 
 .user-avatar {
@@ -230,20 +230,20 @@ body {
     height: 38px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid #F69020;
+    border: 2px solid var(--accent);
 }
 
 .user-avatar-placeholder {
     width: 38px;
     height: 38px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 16px;
     font-weight: 700;
-    color: #252121;
+    color: var(--on-accent-dark);
 }
 
 .user-details {
@@ -256,7 +256,7 @@ body {
 .user-name {
     font-size: 13px;
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
     white-space: nowrap;
 }
 
@@ -267,15 +267,15 @@ body {
 }
 
 .user-meta-direction {
-    font-size: 9px;
-    color: #F69020;
+    font-size: 12px;
+    color: var(--accent-text);
     white-space: nowrap;
     font-weight: 500;
 }
 
 .user-meta-course {
-    font-size: 8px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
     white-space: nowrap;
 }
 
@@ -283,7 +283,7 @@ body {
     display: flex;
     align-items: center;
     gap: 6px;
-    background: rgba(0,0,0,0.3);
+    background: var(--glass-2);
     padding: 3px 8px;
     border-radius: 40px;
     margin-left: 6px;
@@ -296,39 +296,39 @@ body {
 }
 
 .currency-icon {
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .currency-value {
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 600;
-    color: #FFC619;
+    color: var(--accent-2-text);
 }
 
 .btn-profile, .btn-logout {
     padding: 5px 12px;
     border-radius: 40px;
     text-decoration: none;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     transition: all 0.3s;
     white-space: nowrap;
 }
 
 .btn-profile {
-    background: rgba(255, 255, 255, 0.1);
-    color: #FFFFFF;
-    border: 1px solid rgba(255,255,255,0.2);
+    background: var(--glass-3);
+    color: var(--text-primary);
+    border: 1px solid var(--border-strong);
 }
 
 .btn-profile:hover {
-    background: #F69020;
-    border-color: #F69020;
+    background: var(--accent);
+    border-color: var(--accent);
 }
 
 .btn-logout {
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
-    color: #252121;
+    background: var(--accent-gradient);
+    color: var(--on-accent-dark);
 }
 
 .btn-logout:hover {
@@ -360,13 +360,13 @@ body {
     }
     
     .logo {
-        font-size: 22px;
+        font-size: 19px;
     }
     
     .theme-toggle-btn {
         width: 38px;
         height: 38px;
-        font-size: 24px;
+        font-size: 21px;
     }
     
     .nav-toggle-btn {
@@ -393,15 +393,15 @@ body {
     }
     
     .user-name {
-        font-size: 11px;
+        font-size: 12px;
     }
     
     .user-meta-direction {
-        font-size: 8px;
+        font-size: 12px;
     }
     
     .user-meta-course {
-        font-size: 7px;
+        font-size: 12px;
     }
     
     .user-currencies {
@@ -410,12 +410,12 @@ body {
     }
     
     .currency-value {
-        font-size: 9px;
+        font-size: 12px;
     }
     
     .btn-profile, .btn-logout {
         padding: 4px 8px;
-        font-size: 10px;
+        font-size: 12px;
     }
     
     .nav-menu a {
@@ -428,11 +428,11 @@ body {
    КАРТОЧКИ (общие стили)
    ============================================ */
 .card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 25px;
     margin-bottom: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 15px rgba(var(--shadow-rgb), 0.2);
     transition: transform 0.3s;
 }
 
@@ -441,12 +441,12 @@ body {
 }
 
 .card-title {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
     margin-bottom: 15px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #F69020;
-    color: #FFFFFF;
+    border-bottom: 2px solid var(--accent);
+    color: var(--text-primary);
 }
 
 /* ============================================
@@ -460,23 +460,23 @@ body {
 }
 
 .stat-box {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 16px;
     padding: 20px;
     text-align: center;
-    border: 1px solid rgba(255,255,255,0.1);
+    border: 1px solid var(--border-color);
 }
 
 .stat-box-title {
     font-size: 14px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
     margin-bottom: 10px;
 }
 
 .stat-box-value {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 800;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -484,7 +484,7 @@ body {
 
 .stat-box-sub {
     font-size: 12px;
-    color: rgba(255,255,255,0.4);
+    color: var(--text-muted);
     margin-top: 8px;
 }
 
@@ -498,19 +498,19 @@ body {
 .homework-stat-item {
     text-align: center;
     padding: 15px;
-    background: #191B20;
+    background: var(--surface-inset);
     border-radius: 12px;
 }
 
 .homework-stat-number {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .homework-stat-label {
     font-size: 12px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
     margin-top: 5px;
 }
 
@@ -523,14 +523,14 @@ body {
 .rank-item {
     text-align: center;
     padding: 15px 25px;
-    background: #191B20;
+    background: var(--surface-inset);
     border-radius: 12px;
 }
 
 .rank-number {
-    font-size: 36px;
+    font-size: 28px;
     font-weight: 800;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -538,7 +538,7 @@ body {
 
 .rank-label {
     font-size: 12px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
     margin-top: 5px;
 }
 
@@ -553,7 +553,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 12px 15px;
-    background: #191B20;
+    background: var(--surface-inset);
     border-radius: 10px;
 }
 
@@ -564,14 +564,14 @@ body {
 
 .exam-date {
     font-size: 12px;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .btn, .btn-primary {
     display: inline-block;
     padding: 12px 24px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
-    color: #252121;
+    background: var(--accent-gradient);
+    color: var(--on-accent-dark);
     font-weight: 700;
     font-size: 13px;
     text-transform: uppercase;
@@ -589,13 +589,13 @@ body {
 
 .btn-outline {
     background: transparent;
-    border: 1px solid #F69020;
-    color: #F69020;
+    border: 1px solid var(--accent);
+    color: var(--accent-text);
 }
 
 .btn-outline:hover {
-    background: #F69020;
-    color: #252121;
+    background: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .table-wrapper {
@@ -610,17 +610,17 @@ table {
 th, td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 th {
-    background: #202124;
+    background: var(--surface-2);
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 tr:hover {
-    background: rgba(246,144,32,0.1);
+    background: var(--accent-soft);
 }
 
 .status-badge {
@@ -632,18 +632,18 @@ tr:hover {
 }
 
 .status-checked {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .status-pending {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .status-missing {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .form-group {
@@ -654,23 +654,23 @@ tr:hover {
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .form-control, select.form-control {
     width: 100%;
     padding: 12px 16px;
-    background: #202124;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     transition: all 0.3s;
 }
 
 .form-control:focus, select.form-control:focus {
-    border-color: #F69020;
+    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(246,144,32,0.2);
 }
 
@@ -686,17 +686,17 @@ textarea.form-control {
 }
 
 .alert-success {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .alert-error {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .gradient-text {
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -711,15 +711,15 @@ textarea.form-control {
 
 .pagination a, .pagination span {
     padding: 8px 15px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 8px;
     text-decoration: none;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .pagination .current {
-    background: #F69020;
-    color: #252121;
+    background: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .grid-3 {
@@ -736,17 +736,17 @@ textarea.form-control {
 }
 
 .stat-card {
-    background: #282B32;
+    background: var(--surface-1);
     padding: 25px;
     border-radius: 20px;
     text-align: center;
-    border-bottom: 3px solid #F69020;
+    border-bottom: 3px solid var(--accent);
 }
 
 .stat-number {
-    font-size: 36px;
+    font-size: 28px;
     font-weight: 900;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -754,7 +754,7 @@ textarea.form-control {
 
 .stat-label {
     font-size: 14px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-top: 8px;
 }
 
@@ -774,7 +774,7 @@ textarea.form-control {
 }
 
 .stat-item {
-    background: #282B32;
+    background: var(--surface-1);
     padding: 15px 25px;
     border-radius: 20px;
     text-align: center;
@@ -782,45 +782,45 @@ textarea.form-control {
 }
 
 .stat-item.present {
-    border-bottom: 3px solid #28a745;
+    border-bottom: 3px solid var(--success);
 }
 
 .stat-item.late {
-    border-bottom: 3px solid #FFC619;
+    border-bottom: 3px solid var(--accent-2);
 }
 
 .stat-item.absent {
-    border-bottom: 3px solid #dc3545;
+    border-bottom: 3px solid var(--danger);
 }
 
 .stat-item.total {
-    border-bottom: 3px solid #F69020;
+    border-bottom: 3px solid var(--accent);
 }
 
 .stat-count {
-    font-size: 28px;
+    font-size: 23px;
     font-weight: 700;
     display: block;
 }
 
 .stat-item.present .stat-count {
-    color: #28a745;
+    color: var(--success);
 }
 
 .stat-item.late .stat-count {
-    color: #FFC619;
+    color: var(--accent-2-text);
 }
 
 .stat-item.absent .stat-count {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 .stat-item.total .stat-count {
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .attendance-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     overflow: hidden;
 }
@@ -829,17 +829,17 @@ textarea.form-control {
     display: flex;
     gap: 15px;
     padding: 20px;
-    background: #202124;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border-color);
     flex-wrap: wrap;
 }
 
 .search-input {
     padding: 10px 15px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     flex: 1;
@@ -852,10 +852,10 @@ textarea.form-control {
 
 .status-filter, .subject-filter {
     padding: 10px 15px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     min-width: 150px;
@@ -864,10 +864,10 @@ textarea.form-control {
 
 .reset-btn {
     padding: 10px 15px;
-    background: #282B32;
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
     border-radius: 60px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     cursor: pointer;
@@ -875,8 +875,8 @@ textarea.form-control {
 }
 
 .reset-btn:hover {
-    background: #F69020;
-    border-color: #F69020;
+    background: var(--accent);
+    border-color: var(--accent);
 }
 
 .attendance-table {
@@ -888,38 +888,38 @@ textarea.form-control {
 .attendance-table td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .attendance-table th {
-    background: #202124;
+    background: var(--surface-2);
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .attendance-table tbody tr:hover {
-    background: rgba(246,144,32,0.1);
+    background: var(--accent-soft);
 }
 
 .status-badge.presence {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .status-badge.late {
-    background: #FFC619;
-    color: #252121;
+    background: var(--accent-2);
+    color: var(--on-accent-dark);
 }
 
 .status-badge.absence {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .empty-row {
     text-align: center;
     padding: 40px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 /* ============================================
@@ -931,14 +931,14 @@ textarea.form-control {
 }
 
 .event-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 25px;
     margin-bottom: 20px;
     display: flex;
     gap: 20px;
     transition: transform 0.3s;
-    border-left: 4px solid #F69020;
+    border-left: 4px solid var(--accent);
 }
 
 .event-card:hover {
@@ -948,20 +948,20 @@ textarea.form-control {
 .event-date-box {
     min-width: 80px;
     text-align: center;
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 16px;
     padding: 15px;
 }
 
 .event-day {
-    font-size: 32px;
+    font-size: 26px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .event-month {
     font-size: 14px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
 }
 
 .event-content {
@@ -969,9 +969,9 @@ textarea.form-control {
 }
 
 .event-title {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
     margin-bottom: 10px;
 }
 
@@ -979,28 +979,28 @@ textarea.form-control {
     display: inline-block;
     padding: 4px 12px;
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     margin-bottom: 12px;
 }
 
-.event-type.holiday { background: #28a745; color: white; }
-.event-type.exam { background: #dc3545; color: white; }
-.event-type.meeting { background: #17a2b8; color: white; }
-.event-type.deadline { background: #FFC619; color: #252121; }
-.event-type.other { background: #6c757d; color: white; }
+.event-type.holiday { background: var(--success-solid); color: var(--on-accent); }
+.event-type.exam { background: var(--danger-solid); color: var(--on-accent); }
+.event-type.meeting { background: var(--info-solid); color: var(--on-accent); }
+.event-type.deadline { background: var(--accent-2); color: var(--on-accent-dark); }
+.event-type.other { background: var(--neutral); color: var(--text-primary); }
 
 .event-datetime, .event-location {
     display: flex;
     align-items: center;
     gap: 8px;
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 10px;
 }
 
 .event-description {
-    color: rgba(255,255,255,0.8);
+    color: var(--text-secondary);
     line-height: 1.5;
     margin-top: 12px;
 }
@@ -1014,23 +1014,23 @@ textarea.form-control {
 
 .group-badge {
     padding: 3px 10px;
-    background: #202124;
-    color: #F69020;
+    background: var(--surface-2);
+    color: var(--accent-text);
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .group-badge.all {
-    background: #28a745;
-    color: white;
+    background: var(--success-solid);
+    color: var(--on-accent);
 }
 
 .empty-events {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 /* ============================================
@@ -1049,7 +1049,7 @@ textarea.form-control {
 }
 
 .material-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -1067,7 +1067,7 @@ textarea.form-control {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+    background: linear-gradient(90deg, transparent, var(--glass-1), transparent);
     transition: left 0.5s;
 }
 
@@ -1077,11 +1077,11 @@ textarea.form-control {
 
 .material-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 30px rgba(var(--shadow-rgb), 0.3);
 }
 
 .material-icon {
-    font-size: 40px;
+    font-size: 32px;
     transition: transform 0.3s ease;
 }
 
@@ -1096,18 +1096,18 @@ textarea.form-control {
 .material-title {
     font-size: 18px;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
     margin-bottom: 8px;
     transition: color 0.3s;
 }
 
 .material-card:hover .material-title {
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .material-description {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 10px;
     line-height: 1.4;
 }
@@ -1116,25 +1116,25 @@ textarea.form-control {
     display: flex;
     gap: 15px;
     margin-bottom: 8px;
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .subject-tag {
     display: inline-block;
     padding: 4px 12px;
-    background: #202124;
-    color: #F69020;
+    background: var(--surface-2);
+    color: var(--accent-text);
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     margin-bottom: 12px;
     transition: all 0.3s;
 }
 
 .material-card:hover .subject-tag {
-    background: #F69020;
-    color: #252121;
+    background: var(--accent);
+    color: var(--on-accent-dark);
 }
 
 .btn-download {
@@ -1142,9 +1142,9 @@ textarea.form-control {
     align-items: center;
     gap: 8px;
     padding: 8px 16px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-size: 12px;
     font-weight: 700;
     text-decoration: none;
@@ -1160,9 +1160,9 @@ textarea.form-control {
 .empty-materials {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     grid-column: 1 / -1;
 }
 
@@ -1177,13 +1177,13 @@ textarea.form-control {
 .total-rewards {
     text-align: center;
     padding: 10px 20px;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 40px;
-    color: #252121;
+    color: var(--on-accent-dark);
 }
 
 .total-count {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 700;
     display: block;
 }
@@ -1200,7 +1200,7 @@ textarea.form-control {
 }
 
 .reward-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -1214,7 +1214,7 @@ textarea.form-control {
 }
 
 .reward-icon {
-    font-size: 48px;
+    font-size: 34px;
 }
 
 .reward-info {
@@ -1224,19 +1224,19 @@ textarea.form-control {
 .reward-name {
     font-size: 18px;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
     margin-bottom: 5px;
 }
 
 .reward-description {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 8px;
 }
 
 .reward-date {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .reward-bonus {
@@ -1244,13 +1244,13 @@ textarea.form-control {
 }
 
 .bonus-coins {
-    color: #FFC619;
+    color: var(--accent-2-text);
     font-weight: 700;
     font-size: 14px;
 }
 
 .bonus-gems {
-    color: #17a2b8;
+    color: var(--info);
     font-weight: 700;
     font-size: 14px;
     margin-top: 5px;
@@ -1259,18 +1259,18 @@ textarea.form-control {
 .empty-rewards {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
 }
 
 .empty-icon {
-    font-size: 64px;
+    font-size: 34px;
     margin-bottom: 20px;
     opacity: 0.5;
 }
 
 .empty-rewards p {
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     font-size: 16px;
 }
 
@@ -1294,7 +1294,7 @@ textarea.form-control {
 }
 
 .exam-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 16px;
     padding: 20px;
     transition: all 0.3s;
@@ -1302,7 +1302,7 @@ textarea.form-control {
 
 .exam-card:hover {
     transform: translateX(5px);
-    background: rgba(246,144,32,0.05);
+    background: var(--accent-soft);
 }
 
 .exam-header {
@@ -1317,13 +1317,13 @@ textarea.form-control {
 .exam-subject {
     font-size: 18px;
     font-weight: 700;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .exam-grade {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 800;
-    color: #FFC619;
+    color: var(--accent-2-text);
 }
 
 .exam-info {
@@ -1335,20 +1335,20 @@ textarea.form-control {
 
 .exam-date {
     font-size: 13px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
 }
 
 .exam-professor {
     font-size: 13px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
 }
 
 .empty-state {
     text-align: center;
     padding: 60px;
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 /* ============================================
@@ -1360,12 +1360,12 @@ textarea.form-control {
 }
 
 .page-subtitle {
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     font-size: 14px;
 }
 
 .appeal-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 30px;
     margin-bottom: 20px;
@@ -1374,19 +1374,19 @@ textarea.form-control {
 .char-counter {
     text-align: right;
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     margin-top: 5px;
 }
 
 .form-tips {
-    background: #202124;
+    background: var(--surface-2);
     padding: 15px;
     border-radius: 12px;
     margin-bottom: 25px;
 }
 
 .form-tips h4 {
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 10px;
     font-size: 14px;
 }
@@ -1397,25 +1397,25 @@ textarea.form-control {
 
 .form-tips li {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 5px;
 }
 
 .info-card {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 20px;
     padding: 20px;
 }
 
 .info-card h3 {
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 10px;
     font-size: 16px;
 }
 
 .info-card p {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     line-height: 1.5;
     margin-bottom: 8px;
 }
@@ -1429,8 +1429,8 @@ textarea.form-control {
 }
 
 .warning-banner {
-    background: #202124;
-    border-left: 4px solid #dc3545;
+    background: var(--surface-2);
+    border-left: 4px solid var(--danger);
     border-radius: 20px;
     padding: 20px;
     display: flex;
@@ -1440,22 +1440,22 @@ textarea.form-control {
 }
 
 .warning-icon {
-    font-size: 48px;
+    font-size: 34px;
 }
 
 .warning-text h3 {
-    color: #dc3545;
+    color: var(--danger);
     margin-bottom: 5px;
 }
 
 .warning-text p {
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     font-size: 13px;
     margin-bottom: 3px;
 }
 
 .complaint-card {
-    background: #282B32;
+    background: var(--surface-1);
     border-radius: 20px;
     padding: 30px;
     margin-bottom: 25px;
@@ -1467,7 +1467,7 @@ textarea.form-control {
     gap: 10px;
     margin-bottom: 25px;
     padding: 10px;
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 12px;
 }
 
@@ -1479,13 +1479,13 @@ textarea.form-control {
 
 .form-check label {
     font-size: 13px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     cursor: pointer;
 }
 
 .btn-submit {
-    background: #dc3545;
-    color: white;
+    background: var(--danger-solid);
+    color: var(--on-accent);
 }
 
 .btn-submit:hover {
@@ -1499,7 +1499,7 @@ textarea.form-control {
 .telegram-container {
     display: flex;
     height: calc(96vh - 104px);
-    background: #1a1c21;
+    background: var(--surface-inset);
     border-radius: 16px;
     overflow: hidden;
     margin-top: 10px;
@@ -1507,8 +1507,8 @@ textarea.form-control {
 
 .telegram-sidebar {
     width: 320px;
-    background: #202124;
-    border-right: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-right: 1px solid var(--border-color);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -1519,7 +1519,7 @@ textarea.form-control {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .new-chat-btn {
@@ -1528,7 +1528,7 @@ textarea.form-control {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #F69020;
+    background: var(--accent);
     border-radius: 50%;
     text-decoration: none;
     transition: transform 0.2s;
@@ -1540,7 +1540,7 @@ textarea.form-control {
 
 .sidebar-menu {
     padding: 8px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
     display: none;
 }
 
@@ -1551,12 +1551,12 @@ textarea.form-control {
 .menu-arrow {
     margin-left: auto;
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .more-submenu {
     display: none;
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 8px;
     margin: 4px 8px;
     overflow: hidden;
@@ -1570,38 +1570,38 @@ textarea.form-control {
     padding: 10px 16px 10px 48px;
     cursor: pointer;
     transition: background 0.2s;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 13px;
 }
 
 .submenu-item:hover {
-    background: rgba(255,255,255,0.05);
+    background: var(--glass-1);
 }
 
 .submenu-version {
     padding: 10px 16px 10px 48px;
-    color: rgba(255,255,255,0.4);
-    font-size: 11px;
+    color: var(--text-muted);
+    font-size: 12px;
 }
 
 .sidebar-search {
     padding: 12px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .sidebar-search input {
     width: 100%;
     padding: 8px 12px;
-    background: #2a2c32;
+    background: var(--surface-3);
     border: none;
     border-radius: 20px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 13px;
     outline: none;
 }
 
 .sidebar-search input::placeholder {
-    color: rgba(255,255,255,0.4);
+    color: var(--text-muted);
 }
 
 .sidebar-chats {
@@ -1616,29 +1616,29 @@ textarea.form-control {
     padding: 10px 12px;
     cursor: pointer;
     transition: background 0.2s;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid var(--border-subtle);
 }
 
 .chat-item:hover {
-    background: rgba(255,255,255,0.05);
+    background: var(--glass-1);
 }
 
 .chat-item.active {
-    background: rgba(246,144,32,0.15);
-    border-left: 3px solid #F69020;
+    background: var(--accent-soft-2);
+    border-left: 3px solid var(--accent);
 }
 
 .chat-avatar .avatar {
     width: 44px;
     height: 44px;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 16px;
     font-weight: 700;
-    color: #252121;
+    color: var(--on-accent-dark);
     position: relative;
 }
 
@@ -1648,9 +1648,9 @@ textarea.form-control {
     right: 2px;
     width: 10px;
     height: 10px;
-    background: #28a745;
+    background: var(--success-solid);
     border-radius: 50%;
-    border: 2px solid #202124;
+    border: 2px solid var(--surface-2);
 }
 
 .chat-info {
@@ -1660,36 +1660,36 @@ textarea.form-control {
 
 .chat-name {
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     margin-bottom: 4px;
 }
 
 .chat-last-msg {
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
 .chat-time {
-    font-size: 10px;
-    color: rgba(255,255,255,0.4);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .telegram-chat {
     flex: 1;
     display: flex;
     flex-direction: column;
-    background: #1a1c21;
+    background: var(--surface-inset);
     overflow: hidden;
 }
 
 .chat-header {
     padding: 12px 20px;
-    background: #202124;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -1705,32 +1705,32 @@ textarea.form-control {
 .chat-avatar-lg .avatar-lg {
     width: 44px;
     height: 44px;
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 18px;
     font-weight: 700;
-    color: #252121;
+    color: var(--on-accent-dark);
 }
 
 .chat-user-name {
     font-weight: 600;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 15px;
 }
 
 .chat-user-role {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
     font-weight: normal;
 }
 
 .chat-menu-btn {
     background: none;
     border: none;
-    color: #FFFFFF;
+    color: var(--text-primary);
     cursor: pointer;
     padding: 8px;
     border-radius: 50%;
@@ -1741,19 +1741,19 @@ textarea.form-control {
 }
 
 .chat-menu-btn:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .chat-menu-dropdown {
     position: absolute;
     top: 60px;
     right: 20px;
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 12px;
     overflow: hidden;
     z-index: 100;
     min-width: 180px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 20px rgba(var(--shadow-rgb), 0.3);
 }
 
 .delete-chat-btn {
@@ -1761,7 +1761,7 @@ textarea.form-control {
     padding: 12px 16px;
     background: none;
     border: none;
-    color: #FFFFFF;
+    color: var(--text-primary);
     text-align: left;
     cursor: pointer;
     transition: background 0.2s;
@@ -1769,11 +1769,11 @@ textarea.form-control {
 }
 
 .delete-chat-btn:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .delete-chat-btn.both {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 .chat-messages {
@@ -1791,11 +1791,11 @@ textarea.form-control {
 }
 
 .date-divider span {
-    background: #2a2c32;
+    background: var(--surface-3);
     padding: 4px 12px;
     border-radius: 20px;
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .message {
@@ -1820,14 +1820,14 @@ textarea.form-control {
 }
 
 .message.sent .message-bubble {
-    background: #007AFF;
-    color: #FFFFFF;
+    background: var(--bubble-sent);
+    color: var(--on-accent);
     border-bottom-right-radius: 4px;
 }
 
 .message.received .message-bubble {
-    background: #474a53;
-    color: #FFFFFF;
+    background: var(--bubble-received);
+    color: var(--text-primary);
     border-bottom-left-radius: 4px;
 }
 
@@ -1850,7 +1850,7 @@ textarea.form-control {
 }
 
 .message-time {
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 4px;
     opacity: 0.7;
     display: flex;
@@ -1860,27 +1860,27 @@ textarea.form-control {
 }
 
 .message.sent .message-time {
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
 }
 
 .message.received .message-time {
-    color: rgba(0,0,0,0.5);
+    color: var(--text-muted);
 }
 
 .message-status {
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .message-status.read {
-    color: #34C759;
+    color: var(--success);
 }
 
 .message-status.delivered {
-    color: #34C759;
+    color: var(--success);
 }
 
 .message-status.sent {
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
 }
 
 .message:hover .message-actions {
@@ -1898,31 +1898,31 @@ textarea.form-control {
 }
 
 .message-actions button:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .chat-input-area {
     padding: 12px 20px;
-    background: #202124;
-    border-top: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-2);
+    border-top: 1px solid var(--border-color);
 }
 
 .typing-indicator {
     padding: 6px 12px;
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 20px;
     display: inline-flex;
     align-items: center;
     gap: 4px;
     margin-bottom: 8px;
     font-size: 12px;
-    color: rgba(255,255,255,0.6);
+    color: var(--text-muted);
 }
 
 .typing-indicator span {
     width: 6px;
     height: 6px;
-    background: #F69020;
+    background: var(--accent);
     border-radius: 50%;
     display: inline-block;
     animation: typing 1.4s infinite ease-in-out;
@@ -1948,7 +1948,7 @@ textarea.form-control {
     display: flex;
     align-items: center;
     gap: 8px;
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 24px;
     padding: 8px 12px;
     position: relative;
@@ -1968,14 +1968,14 @@ textarea.form-control {
 }
 
 .tool-btn:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .message-input {
     flex: 1;
     background: none;
     border: none;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
     outline: none;
     resize: none;
@@ -1984,11 +1984,11 @@ textarea.form-control {
 }
 
 .message-input::placeholder {
-    color: rgba(255,255,255,0.4);
+    color: var(--text-muted);
 }
 
 .send-btn {
-    background: #F69020;
+    background: var(--accent);
     border: none;
     width: 36px;
     height: 36px;
@@ -2005,7 +2005,7 @@ textarea.form-control {
 }
 
 .file-preview {
-    background: #2a2c32;
+    background: var(--surface-3);
     padding: 8px 12px;
     border-radius: 20px;
     margin-bottom: 8px;
@@ -2013,14 +2013,14 @@ textarea.form-control {
     align-items: center;
     gap: 8px;
     font-size: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
 }
 
 .remove-file-btn {
     background: none;
     border: none;
     cursor: pointer;
-    color: #dc3545;
+    color: var(--danger);
     font-size: 14px;
 }
 
@@ -2030,12 +2030,12 @@ textarea.form-control {
     right: -400px;
     width: 360px;
     height: 100vh;
-    background: #202124;
+    background: var(--surface-2);
     z-index: 1000;
     transition: right 0.3s ease;
     display: flex;
     flex-direction: column;
-    box-shadow: -4px 0 20px rgba(0,0,0,0.3);
+    box-shadow: -4px 0 20px rgba(var(--shadow-rgb), 0.3);
 }
 
 .profile-sidebar.open {
@@ -2044,24 +2044,24 @@ textarea.form-control {
 
 .profile-sidebar-header {
     padding: 20px;
-    background: #2a2c32;
+    background: var(--surface-3);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .profile-sidebar-header h3 {
     margin: 0;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 18px;
 }
 
 .close-sidebar {
     background: none;
     border: none;
-    color: #FFFFFF;
-    font-size: 24px;
+    color: var(--text-primary);
+    font-size: 21px;
     cursor: pointer;
 }
 
@@ -2086,18 +2086,18 @@ textarea.form-control {
 .profile-field {
     margin-bottom: 16px;
     padding-bottom: 12px;
-    border-bottom: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid var(--border-subtle);
 }
 
 .profile-field strong {
     display: block;
-    color: #F69020;
+    color: var(--accent-text);
     font-size: 12px;
     margin-bottom: 6px;
 }
 
 .profile-field span {
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 14px;
 }
 
@@ -2107,7 +2107,7 @@ textarea.form-control {
 }
 
 .profile-edit-link a {
-    color: #F69020;
+    color: var(--accent-text);
     text-decoration: none;
     font-size: 14px;
 }
@@ -2117,53 +2117,53 @@ textarea.form-control {
     align-items: center;
     justify-content: center;
     height: 100%;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     font-size: 14px;
 }
 
 .empty-chats {
     padding: 40px;
     text-align: center;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     font-size: 13px;
 }
 
 .message-context-menu {
     position: fixed;
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 6px;
     overflow: hidden;
     z-index: 1001;
     min-width: 130px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-    font-size: 11px;
+    box-shadow: 0 4px 20px rgba(var(--shadow-rgb), 0.3);
+    font-size: 12px;
 }
 
 .message-context-menu .context-item {
     padding: 6px 10px;
     cursor: pointer;
     transition: background 0.2s;
-    color: #FFFFFF;
-    font-size: 11px;
+    color: var(--text-primary);
+    font-size: 12px;
 }
 
 .message-context-menu .context-item:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
 }
 
 .message-context-menu .context-item.delete {
-    color: #dc3545;
+    color: var(--danger);
 }
 
 .message-context-menu hr {
     margin: 4px 0;
-    border-color: rgba(255,255,255,0.1);
+    border-color: var(--border-color);
 }
 
 .reply-preview-bar {
     padding: 10px 20px;
-    background: #2a2c32;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-3);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .reply-preview-content {
@@ -2171,21 +2171,21 @@ textarea.form-control {
     justify-content: space-between;
     align-items: center;
     font-size: 13px;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .cancel-reply-btn {
     background: none;
     border: none;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 16px;
     cursor: pointer;
     padding: 5px;
 }
 
 .reply-preview-inline {
-    background: rgba(0,0,0,0.15);
-    border-left: 3px solid #F69020;
+    background: var(--glass-2);
+    border-left: 3px solid var(--accent);
     padding: 6px 10px;
     margin-bottom: 8px;
     border-radius: 10px;
@@ -2193,13 +2193,13 @@ textarea.form-control {
 
 .reply-sender {
     font-weight: 700;
-    font-size: 11px;
-    color: #F69020;
+    font-size: 12px;
+    color: var(--accent-text);
     margin-bottom: 3px;
 }
 
 .reply-text {
-    font-size: 11px;
+    font-size: 12px;
     opacity: 0.8;
 }
 
@@ -2208,8 +2208,8 @@ textarea.form-control {
     bottom: 30px;
     left: 50%;
     transform: translateX(-50%);
-    background: #2a2c32;
-    color: #FFFFFF;
+    background: var(--surface-3);
+    color: var(--text-primary);
     padding: 10px 20px;
     border-radius: 30px;
     font-size: 13px;
@@ -2232,10 +2232,10 @@ textarea.form-control {
 .send-forward-btn {
     flex: 1;
     padding: 10px;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     border: none;
     border-radius: 12px;
-    color: #252121;
+    color: var(--on-accent-dark);
     font-weight: 700;
     cursor: pointer;
 }
@@ -2243,10 +2243,10 @@ textarea.form-control {
 .cancel-forward-btn {
     flex: 1;
     padding: 10px;
-    background: #2a2c32;
+    background: var(--surface-3);
     border: none;
     border-radius: 12px;
-    color: #FFFFFF;
+    color: var(--text-primary);
     cursor: pointer;
 }
 
@@ -2264,7 +2264,7 @@ textarea.form-control {
 }
 
 .forward-chat-item:hover {
-    background: #2a2c32;
+    background: var(--surface-3);
 }
 
 .profile-modal {
@@ -2273,7 +2273,7 @@ textarea.form-control {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0,0,0,0.8);
+    background: var(--backdrop);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2281,7 +2281,7 @@ textarea.form-control {
 }
 
 .profile-modal-content {
-    background: #202124;
+    background: var(--surface-2);
     border-radius: 20px;
     width: 350px;
     max-width: 90%;
@@ -2293,21 +2293,21 @@ textarea.form-control {
     justify-content: space-between;
     align-items: center;
     padding: 15px 20px;
-    background: #2a2c32;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: var(--surface-3);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .profile-modal-header h3 {
     margin: 0;
-    color: #FFFFFF;
+    color: var(--text-primary);
     font-size: 18px;
 }
 
 .close-profile-modal {
     background: none;
     border: none;
-    color: #FFFFFF;
-    font-size: 24px;
+    color: var(--text-primary);
+    font-size: 21px;
     cursor: pointer;
 }
 
@@ -2325,33 +2325,33 @@ textarea.form-control {
 }
 
 .profile-modal-avatar.placeholder {
-    background: linear-gradient(135deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    background: var(--accent-gradient);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 48px;
+    font-size: 34px;
     font-weight: 700;
-    color: #252121;
+    color: var(--on-accent-dark);
     margin: 0 auto 15px auto;
 }
 
 .profile-modal-name {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
-    color: #FFFFFF;
+    color: var(--text-primary);
     margin-bottom: 15px;
 }
 
 .profile-modal-info {
     font-size: 14px;
-    color: rgba(255,255,255,0.7);
+    color: var(--text-secondary);
     margin-bottom: 8px;
 }
 
 .forward-badge {
     cursor: pointer;
     text-decoration: underline;
-    font-size: 11px;
+    font-size: 12px;
     opacity: 0.7;
     margin-bottom: 5px;
     display: inline-block;
@@ -2359,7 +2359,7 @@ textarea.form-control {
 
 .forward-badge:hover {
     opacity: 1;
-    color: #F69020;
+    color: var(--accent-text);
 }
 
 .reaction-badge {
@@ -2372,20 +2372,20 @@ textarea.form-control {
 }
 
 .reaction-picker {
-    background: #2a2c32;
+    background: var(--surface-3);
     border-radius: 20px;
     padding: 12px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    box-shadow: 0 8px 25px rgba(var(--shadow-rgb), 0.3);
     animation: fadeInUp 0.2s ease;
 }
 
 .reaction-picker-title {
     font-size: 12px;
-    color: rgba(255,255,255,0.5);
+    color: var(--text-muted);
     text-align: center;
     margin-bottom: 10px;
     padding-bottom: 8px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 .reaction-picker-grid {
@@ -2395,7 +2395,7 @@ textarea.form-control {
 }
 
 .reaction-option {
-    font-size: 28px;
+    font-size: 23px;
     cursor: pointer;
     padding: 8px;
     text-align: center;
@@ -2404,16 +2404,16 @@ textarea.form-control {
 }
 
 .reaction-option:hover {
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
     transform: scale(1.15);
 }
 
 .profile-modal-role {
     font-size: 14px;
-    color: #F69020;
+    color: var(--accent-text);
     margin-bottom: 15px;
     padding-bottom: 10px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid var(--border-color);
 }
 
 @keyframes fadeInUp {
@@ -2438,7 +2438,7 @@ textarea.form-control {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    background: rgba(255,255,255,0.1);
+    background: var(--glass-3);
     padding: 4px 10px;
     border-radius: 30px;
     font-size: 13px;
@@ -2447,7 +2447,7 @@ textarea.form-control {
 }
 
 .reaction-badge:hover {
-    background: rgba(246,144,32,0.3);
+    background: var(--accent-soft-2);
     transform: scale(1.05);
 }
 
@@ -2478,9 +2478,9 @@ textarea.form-control {
 }
 
 .Journal p {
-    color: #F69020;
+    color: var(--accent-text);
     font-weight: bold;
-    font-size: 55px;
+    font-size: 34px;
     text-shadow: 0 0 10px rgba(246,144,32,0.3);
     line-height: 100%;
     letter-spacing: 0.3px;
@@ -2492,7 +2492,7 @@ textarea.form-control {
     position: absolute;
     width: 440px;
     height: 16px;
-    background: linear-gradient(90deg, #EA422A, #F69020, #FFC619);
+    background: var(--accent-gradient-90);
     top: 100px;
     left: -2px;
 }
@@ -2501,7 +2501,7 @@ textarea.form-control {
     position: absolute;
     width: 16.5px;
     height: 170px;
-    background: linear-gradient(180deg, #EA422A, #F69020, #FFC619);
+    background: var(--accent-gradient-180);
     top: 100px;
     left: -2px;
 }
@@ -2519,18 +2519,18 @@ textarea.form-control {
     width: 380px;
     height: 20px;
     margin-bottom: 9px;
-    border: 0.9px solid rgba(255,255,255,0.2);
+    border: 0.9px solid var(--border-strong);
     border-radius: 2px;
     outline: none;
     transition: 0.5s;
-    background: #202124;
-    color: #FFFFFF;
+    background: var(--surface-2);
+    color: var(--text-primary);
     padding: 2px 4px;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .username_field:focus {
-    border: 0.9px solid #F69020;
+    border: 0.9px solid var(--accent);
     box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
     transition: 0.5s;
 }
@@ -2538,28 +2538,28 @@ textarea.form-control {
 .userpassword_field {
     width: 380px;
     height: 20px;
-    border: 0.9px solid rgba(255,255,255,0.2);
+    border: 0.9px solid var(--border-strong);
     border-radius: 2px;
     outline: none;
-    background: #202124;
-    color: #FFFFFF;
+    background: var(--surface-2);
+    color: var(--text-primary);
     padding: 2px 4px;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .userpassword_field:focus {
-    border: 0.9px solid #F69020;
+    border: 0.9px solid var(--accent);
     box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
     transition: 0.5s;
 }
 
 .Login {
-    font-size: 10px;
+    font-size: 12px;
     height: 22px;
     width: 40px;
     padding: 4px 8px;
-    color: #252121;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    color: var(--on-accent-dark);
+    background: var(--accent-gradient);
     border: none;
     border-radius: 3px;
     margin-left: 185px;
@@ -2576,10 +2576,10 @@ textarea.form-control {
 
 .Forgot_your_password {
     width: 150px;
-    font-size: 9px;
+    font-size: 12px;
     background: none;
     border: none;
-    color: #F69020;
+    color: var(--accent-text);
     cursor: pointer;
     margin-top: 28px;
     margin-left: 132px;
@@ -2588,15 +2588,15 @@ textarea.form-control {
 }
 
 .Forgot_your_password:hover {
-    color: #FFC619;
+    color: var(--accent-2-text);
     font-weight: bold;
-    font-size: 11px;
+    font-size: 12px;
     text-decoration: underline;
     transition: 0.35s;
 }
 
 .fields_of_Journal input {
-    font-size: 10px;
+    font-size: 12px;
     padding: 2px 4px;
 }
 
@@ -2611,9 +2611,9 @@ textarea.form-control {
 }
 
 .Journal_remove_password p {
-    color: #F69020;
+    color: var(--accent-text);
     font-weight: bold;
-    font-size: 55px;
+    font-size: 34px;
     text-shadow: 0 0 10px rgba(246,144,32,0.3);
     line-height: 100%;
     letter-spacing: 0.3px;
@@ -2625,7 +2625,7 @@ textarea.form-control {
     position: absolute;
     width: 440px;
     height: 16px;
-    background: linear-gradient(90deg, #EA422A, #F69020, #FFC619);
+    background: var(--accent-gradient-90);
     top: 116px;
     left: -2px;
 }
@@ -2634,7 +2634,7 @@ textarea.form-control {
     position: absolute;
     width: 16.5px;
     height: 150px;
-    background: linear-gradient(180deg, #EA422A, #F69020, #FFC619);
+    background: var(--accent-gradient-180);
     top: 116px;
     left: -2px;
 }
@@ -2650,17 +2650,17 @@ textarea.form-control {
 .useremail_field {
     width: 380px;
     height: 20px;
-    border: 0.9px solid rgba(255,255,255,0.2);
+    border: 0.9px solid var(--border-strong);
     border-radius: 2px;
     outline: none;
-    background: #202124;
-    color: #FFFFFF;
+    background: var(--surface-2);
+    color: var(--text-primary);
     padding: 2px 4px;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .useremail_field:focus {
-    border: 0.9px solid #F69020;
+    border: 0.9px solid var(--accent);
     box-shadow: 0px 0px 10px rgba(246,144,32,0.3);
     transition: 0.5s;
 }
@@ -2671,12 +2671,12 @@ textarea.form-control {
 }
 
 .form_Send {
-    font-size: 9px;
+    font-size: 12px;
     height: 22px;
     width: 60px;
     padding: 4px 4px;
-    color: #252121;
-    background: linear-gradient(93.25deg, #EA422A 0%, #F69020 48.58%, #FFC619 101.38%);
+    color: var(--on-accent-dark);
+    background: var(--accent-gradient);
     border: none;
     border-radius: 3px;
     margin-left: 174px;
@@ -2693,10 +2693,10 @@ textarea.form-control {
 
 .Return_to_the_login_page {
     width: 150px;
-    font-size: 9px;
+    font-size: 12px;
     background: none;
     border: none;
-    color: #F69020;
+    color: var(--accent-text);
     cursor: pointer;
     text-decoration: none;
     margin-top: 28px;
@@ -2704,15 +2704,15 @@ textarea.form-control {
 }
 
 .Return_to_the_login_page:hover {
-    color: #FFC619;
+    color: var(--accent-2-text);
     font-weight: bold;
-    font-size: 11px;
+    font-size: 12px;
     text-decoration: underline;
     transition: 0.35s;
 }
 
 .fields_of_JournalRP input {
-    font-size: 10px;
+    font-size: 12px;
     padding: 2px 4px;
 }
 
@@ -2720,11 +2720,11 @@ textarea.form-control {
     position: absolute;
     top: 157px;
     right: 290px;
-    color: #dc3545;
-    font-size: 9px;
+    color: var(--danger);
+    font-size: 12px;
     text-align: center;
     padding: 2px;
-    background-color: rgba(220,53,69,0.2);
+    background-color: var(--danger-soft-bg);
     border-radius: 5px;
     transition: 1s;
 }
@@ -2736,8 +2736,8 @@ textarea.form-control {
     transform: translateX(-50%);
     display: flex;
     gap: 15px;
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .language-switcher span {
@@ -2746,1291 +2746,6 @@ textarea.form-control {
 }
 
 .language-switcher span:hover {
-    color: #F69020;
+    color: var(--accent-text);
     font-weight: bold;
-}
-
-/* ============================================
-   СВЕТЛАЯ ТЕМА (light-theme)
-   ============================================ */
-body.light-theme,
-body.light-theme p,
-body.light-theme span,
-body.light-theme div,
-body.light-theme h1,
-body.light-theme h2,
-body.light-theme h3,
-body.light-theme h4,
-body.light-theme li,
-body.light-theme td:not(.grade-cell) {
-    color: #212529;
-}
-
-body.light-theme .text-muted,
-body.light-theme .form-text,
-body.light-theme .help-text {
-    color: #6c757d !important;
-}
-
-body.light-theme {
-    background: #e9ecef;
-}
-
-body.light-theme * {
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-}
-
-/* Header и навигация в светлой теме */
-body.light-theme .header {
-    background: #ffffff;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
-}
-
-body.light-theme .logo {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-body.light-theme .nav-menu a {
-    color: #495057;
-}
-
-body.light-theme .nav-menu a:hover {
-    color: #d95b1a;
-}
-
-body.light-theme .user-name,
-body.light-theme .user-meta-direction,
-body.light-theme .user-meta-course {
-    color: #212529;
-}
-
-body.light-theme .user-meta-direction {
-    color: #d95b1a;
-}
-
-body.light-theme .user-meta-course {
-    color: #6c757d;
-}
-
-body.light-theme .btn-profile {
-    background: #f8f9fa;
-    color: #212529;
-    border-color: #dee2e6;
-}
-
-body.light-theme .btn-profile:hover {
-    background: #d95b1a;
-    color: white;
-}
-
-body.light-theme .btn-logout {
-    background: #b83b2a;
-    color: white;
-}
-
-body.light-theme .theme-toggle-btn {
-    color: #212529;
-}
-
-body.light-theme .theme-toggle-btn:hover {
-    background: #e9ecef;
-}
-
-/* Карточки в светлой теме */
-body.light-theme .card,
-body.light-theme .stat-box,
-body.light-theme .homework-stat-item,
-body.light-theme .rank-item,
-body.light-theme .exam-item,
-body.light-theme .create-card,
-body.light-theme .attendance-card,
-body.light-theme .appeal-card,
-body.light-theme .complaint-card,
-body.light-theme .review-card,
-body.light-theme .payment-form-card,
-body.light-theme .poll-card,
-body.light-theme .form-card,
-body.light-theme .table-card,
-body.light-theme .year-card,
-body.light-theme .announcement-card,
-body.light-theme .course-card,
-body.light-theme .direction-card,
-body.light-theme .homework-card,
-body.light-theme .my-review-card,
-body.light-theme .recent-review-card,
-body.light-theme .product-card,
-body.light-theme .reward-card,
-body.light-theme .debtors-card,
-body.light-theme .payments-card,
-body.light-theme .subjects-card,
-body.light-theme .groups-card,
-body.light-theme .schedule-week,
-body.light-theme .filter-bar,
-body.light-theme .modal-content,
-body.light-theme .telegram-sidebar,
-body.light-theme .telegram-chat,
-body.light-theme .chat-item,
-body.light-theme .profile-sidebar,
-body.light-theme .leaderboard-card,
-body.light-theme .pair-item,
-body.light-theme .material-card {
-    background: #ffffff;
-    border-color: #dee2e6;
-}
-
-/* Заголовки в светлой теме */
-body.light-theme .page-title,
-body.light-theme .card-title,
-body.light-theme .section-title,
-body.light-theme .event-title,
-body.light-theme .exam-subject,
-body.light-theme .poll-title,
-body.light-theme .direction-name,
-body.light-theme .year-name,
-body.light-theme .announcement-title,
-body.light-theme .reward-name,
-body.light-theme .product-name,
-body.light-theme .chat-name,
-body.light-theme .my-review-professor,
-body.light-theme .subject-name,
-body.light-theme .group-name,
-body.light-theme .option-text,
-body.light-theme .material-title {
-    color: #212529;
-}
-
-/* Имя студента в светлой теме (разные страницы) */
-body.light-theme .student-name,
-body.light-theme .student-result-name,
-body.light-theme .review-student,
-body.light-theme .student-name-cell {
-    color: #212529;
-}
-
-/* Название предмета в расписании (светлая тема) */
-body.light-theme .pair-subject {
-    color: #212529;
-}
-
-/* Имя преподавателя в расписании (светлая тема) */
-body.light-theme .pair-professor {
-    color: #495057;
-}
-
-/* Время пары в расписании */
-body.light-theme .pair-time {
-    color: #d95b1a;
-}
-
-/* Заголовок ДЗ на странице ДЗ студентов */
-body.light-theme .homework-title {
-    color: #d95b1a;
-}
-
-/* Комментарий к ДЗ */
-body.light-theme .homework-comment {
-    color: #495057;
-    background: #f8f9fa;
-}
-
-/* Дата сдачи ДЗ */
-body.light-theme .submission-date {
-    color: #6c757d;
-}
-
-/* Стили для чисел и статистики в светлой теме */
-body.light-theme .stat-box-value,
-body.light-theme .homework-stat-number,
-body.light-theme .rank-number,
-body.light-theme .stat-number,
-body.light-theme .balance-amount,
-body.light-theme .total-count {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-/* Текст-подсказки в светлой теме */
-body.light-theme .stat-label,
-body.light-theme .homework-stat-label,
-body.light-theme .rank-label,
-body.light-theme .date-label,
-body.light-theme .info-label,
-body.light-theme .pair-group,
-body.light-theme .pair-classroom,
-body.light-theme .message-time,
-body.light-theme .chat-last-msg,
-body.light-theme .chat-time,
-body.light-theme .deadline-date,
-body.light-theme .comment-display,
-body.light-theme .status-display,
-body.light-theme .review-date,
-body.light-theme .material-meta,
-body.light-theme .exam-date,
-body.light-theme .event-datetime,
-body.light-theme .event-location {
-    color: #6c757d;
-}
-
-/* Формы и поля ввода в светлой теме */
-body.light-theme .form-control,
-body.light-theme select.form-control,
-body.light-theme .search-input,
-body.light-theme .status-filter,
-body.light-theme .subject-filter,
-body.light-theme .topic-input,
-body.light-theme .comment-input,
-body.light-theme .filter-input,
-body.light-theme .filter-select,
-body.light-theme .grade-select,
-body.light-theme .message-input,
-body.light-theme .input-field {
-    background: #f8f9fa;
-    border-color: #ced4da;
-    color: #212529;
-}
-
-body.light-theme .form-control:focus,
-body.light-theme select.form-control:focus,
-body.light-theme .search-input:focus,
-body.light-theme .filter-input:focus,
-body.light-theme .filter-select:focus,
-body.light-theme .grade-select:focus,
-body.light-theme .topic-input:focus {
-    border-color: #d95b1a;
-    box-shadow: 0 0 0 3px rgba(217,91,26,0.2);
-}
-
-/* Кнопки в светлой теме */
-body.light-theme .btn-create,
-body.light-theme .btn-submit,
-body.light-theme .btn-save,
-body.light-theme .btn-vote,
-body.light-theme .btn-buy,
-body.light-theme .btn-create-first,
-body.light-theme .btn-add-payment,
-body.light-theme .btn-poll,
-body.light-theme .btn-mark {
-    background: linear-gradient(93.25deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-    color: white;
-}
-
-body.light-theme .btn-create:hover,
-body.light-theme .btn-submit:hover,
-body.light-theme .btn-save:hover,
-body.light-theme .btn-vote:hover,
-body.light-theme .btn-buy:hover,
-body.light-theme .btn-add-payment:hover,
-body.light-theme .btn-poll:hover,
-body.light-theme .btn-mark:hover {
-    box-shadow: 0 5px 15px rgba(217,91,26,0.4);
-}
-
-/* Кнопка СБРОСИТЬ на странице оценок (светлая тема) */
-body.light-theme .reset-btn {
-    background: #e9ecef;
-    border-color: #ced4da;
-    color: #212529;
-}
-
-body.light-theme .reset-btn:hover {
-    background: #d95b1a;
-    color: white;
-}
-
-body.light-theme .btn-cancel,
-body.light-theme .btn-back {
-    background: #e9ecef;
-    color: #212529;
-    border-color: #dee2e6;
-}
-
-body.light-theme .btn-cancel:hover,
-body.light-theme .btn-back:hover {
-    background: #dee2e6;
-}
-
-/* Статус-бейджи в светлой теме */
-body.light-theme .status-badge.pending,
-body.light-theme .deadline-badge.pending {
-    background: #d95b1a;
-    color: white;
-}
-
-body.light-theme .status-badge.completed,
-body.light-theme .deadline-badge.checked {
-    background: #28a745;
-    color: white;
-}
-
-body.light-theme .status-badge.missed,
-body.light-theme .deadline-badge.expired {
-    background: #dc3545;
-    color: white;
-}
-
-/* Сообщения в чате (светлая тема) */
-body.light-theme .message.sent .message-bubble {
-    background: #007AFF;
-    color: white;
-}
-
-body.light-theme .message.received .message-bubble {
-    background: #f1f3f5;
-    color: #212529;
-}
-
-/* Аватары в светлой теме */
-body.light-theme .chat-avatar .avatar,
-body.light-theme .avatar-lg,
-body.light-theme .student-avatar {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-    color: white;
-}
-
-/* Кнопка отправки сообщения */
-body.light-theme .send-btn {
-    background: #d95b1a;
-}
-
-body.light-theme .send-btn:hover {
-    background: #b83b2a;
-}
-
-/* Инструменты чата */
-body.light-theme .tool-btn {
-    color: #6c757d;
-}
-
-body.light-theme .tool-btn:hover {
-    background: #e9ecef;
-}
-
-/* Валюта и баланс */
-body.light-theme .user-currencies {
-    background: #f1f3f5;
-}
-
-body.light-theme .currency-value {
-    color: #d95b1a;
-}
-
-/* Аллерты */
-body.light-theme .alert-success {
-    background: #28a745;
-    color: white;
-}
-
-body.light-theme .alert-error {
-    background: #dc3545;
-    color: white;
-}
-
-/* Пагинация */
-body.light-theme .pagination-btn {
-    background: #f8f9fa;
-    border-color: #dee2e6;
-    color: #212529;
-}
-
-body.light-theme .pagination-btn.active {
-    background: #d95b1a;
-    border-color: #d95b1a;
-    color: white;
-}
-
-body.light-theme .pagination-btn:hover:not(.active) {
-    background: #e9ecef;
-}
-
-/* Hover эффекты для таблиц */
-body.light-theme .table-wrapper table tbody tr:hover,
-body.light-theme .attendance-table tbody tr:hover,
-body.light-theme .debtors-table tr:hover,
-body.light-theme .payments-table tr:hover,
-body.light-theme .subjects-table tr:hover,
-body.light-theme .groups-table tr:hover,
-body.light-theme .leaderboard-table tbody tr:hover {
-    background: #f8f9fa;
-}
-
-/* Пустые состояния */
-body.light-theme .empty-state,
-body.light-theme .empty-materials,
-body.light-theme .empty-polls,
-body.light-theme .empty-events,
-body.light-theme .empty-years,
-body.light-theme .empty-announcements,
-body.light-theme .empty-courses,
-body.light-theme .empty-directions,
-body.light-theme .my-reviews-empty,
-body.light-theme .stories-empty,
-body.light-theme .saved-empty,
-body.light-theme .empty-rewards {
-    background: #f8f9fa;
-    color: #adb5bd;
-}
-
-/* Модальные окна */
-body.light-theme .modal-content {
-    background: #ffffff;
-}
-
-body.light-theme .modal-header {
-    background: #f8f9fa;
-}
-
-body.light-theme .modal-info,
-body.light-theme .topic-section,
-body.light-theme .students-section {
-    background: #ffffff;
-}
-
-body.light-theme .profile-sidebar {
-    background: #ffffff;
-}
-
-body.light-theme .profile-sidebar-header {
-    background: #f8f9fa;
-}
-
-body.light-theme .close-sidebar,
-body.light-theme .modal-close {
-    color: #212529;
-}
-
-/* Меню-иконки */
-body.light-theme .menu-icon .line {
-    background-color: #212529;
-}
-
-/* Архив, контакты, профиль и другие страницы */
-body.light-theme .archived-header,
-body.light-theme .contacts-header,
-body.light-theme .profile-header,
-body.light-theme .settings-header,
-body.light-theme .stories-header,
-body.light-theme .saved-header,
-body.light-theme .wallet-header {
-    border-bottom-color: #dee2e6;
-}
-
-body.light-theme .archived-sidebar-menu,
-body.light-theme .contacts-sidebar-menu,
-body.light-theme .profile-sidebar-menu,
-body.light-theme .settings-sidebar-menu,
-body.light-theme .stories-sidebar-menu,
-body.light-theme .saved-sidebar-menu,
-body.light-theme .wallet-sidebar-menu,
-body.light-theme .more-submenu {
-    background: #ffffff;
-}
-
-body.light-theme .menu-item {
-    color: #212529;
-}
-
-body.light-theme .menu-item:hover {
-    background: #f8f9fa;
-}
-
-body.light-theme .menu-badge {
-    background: #dee2e6;
-    color: #212529;
-}
-
-body.light-theme .submenu-version {
-    border-top-color: #dee2e6;
-    color: #6c757d;
-}
-
-body.light-theme .archived-content,
-body.light-theme .contacts-list,
-body.light-theme .profile-card,
-body.light-theme .settings-content,
-body.light-theme .stories-content,
-body.light-theme .saved-content,
-body.light-theme .wallet-content {
-    background: #ffffff;
-}
-
-body.light-theme .archived-item,
-body.light-theme .contact-item,
-body.light-theme .transaction-item {
-    border-bottom-color: #f0f0f0;
-}
-
-body.light-theme .archived-name,
-body.light-theme .contact-name,
-body.light-theme .transaction-name {
-    color: #1f2d3d;
-}
-
-body.light-theme .archived-preview {
-    color: #8b9eb0;
-}
-
-body.light-theme .settings-section {
-    border-bottom-color: #dee2e6;
-}
-
-body.light-theme .settings-section h3,
-body.light-theme .setting-item span {
-    color: #212529;
-}
-
-body.light-theme .wallet-balance {
-    background: linear-gradient(135deg, #b83b2a, #d95b1a);
-}
-
-body.light-theme .leaderboard-header {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-}
-
-body.light-theme .leaderboard-header .header-title h1 {
-    color: white;
-}
-
-body.light-theme .leaderboard-header .toggle-btn {
-    color: white;
-    border-color: white;
-}
-
-body.light-theme .reward-banner {
-    background: linear-gradient(135deg, #e67e22 0%, #d95b1a 100%);
-}
-
-body.light-theme .reward-text h3,
-body.light-theme .reward-text p {
-    color: white;
-}
-
-body.light-theme .gradient-text {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-body.light-theme .current-user {
-    background: rgba(217,91,26,0.15);
-}
-
-body.light-theme .current-user .student-name {
-    color: #d95b1a;
-}
-
-body.light-theme .warning-banner {
-    background: #d95b1a !important;
-    border-left-color: #ffffff !important;
-}
-body.light-theme .warning-banner .warning-text h3,
-body.light-theme .warning-banner .warning-text p {
-    color: #ffffff !important;
-}
-
-body.light-theme .create-card {
-    background: #ffffff;
-    border: 1px solid #dee2e6;
-}
-
-body.light-theme .form-group label {
-    color: #212529 !important;
-}
-
-body.light-theme .form-text {
-    color: #6c757d !important;
-}
-
-body.light-theme .form-control-file {
-    background: #f8f9fa;
-    border-color: #ced4da;
-    color: #212529;
-}
-
-body.light-theme .groups-checkboxes {
-    background: #f8f9fa;
-    border: 1px solid #dee2e6;
-}
-
-body.light-theme .group-checkbox {
-    color: #212529;
-}
-
-body.light-theme .group-checkbox label {
-    color: #212529;
-}
-
-body.light-theme .info-box {
-    background: #f8f9fa;
-    border: 1px solid #dee2e6;
-}
-
-body.light-theme .info-box h4 {
-    color: #d95b1a;
-}
-
-body.light-theme .info-box p {
-    color: #495057;
-}
-
-/* ============================================
-   ПЕРЕОПРЕДЕЛЕНИЕ ДЛЯ СТРАНИЦЫ ОТЗЫВОВ (review.html) - СВЕТЛАЯ ТЕМА
-   ============================================ */
-body.light-theme .reward-banner,
-body.light-theme div.reward-banner {
-    background: #ffffff !important;
-    border: 1px solid #dee2e6 !important;
-}
-
-body.light-theme .reward-text h3,
-body.light-theme .reward-text p,
-body.light-theme .reward-text * {
-    color: #212529 !important;
-}
-
-body.light-theme .balance-card,
-body.light-theme div.balance-card {
-    background: #ffffff !important;
-    border: 1px solid #dee2e6 !important;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05) !important;
-}
-
-body.light-theme .balance-title,
-body.light-theme .balance-card .balance-title {
-    color: #6c757d !important;
-}
-
-body.light-theme .balance-amount,
-body.light-theme .balance-card .balance-amount {
-    color: #212529 !important;
-}
-
-body.light-theme .balance-amount .coins,
-body.light-theme .balance-amount .gems,
-body.light-theme .balance-card .balance-amount .coins,
-body.light-theme .balance-card .balance-amount .gems {
-    background: #e9ecef !important;
-    color: #212529 !important;
-}
-
-body.light-theme .review-card,
-body.light-theme div.review-card {
-    background: #ffffff !important;
-    border: 1px solid #dee2e6 !important;
-}
-
-body.light-theme .review-card .form-group label {
-    color: #212529 !important;
-}
-
-body.light-theme .review-card .form-control,
-body.light-theme .review-card select.form-control {
-    background: #f8f9fa !important;
-    border-color: #ced4da !important;
-    color: #212529 !important;
-}
-
-/* ============================================
-   ТЕМНАЯ ТЕМА (dark-mode) - для справки
-   ============================================ */
-body.dark-mode {
-    background: #1a1a2e;
-}
-
-body.dark-mode .archived-header,
-body.dark-mode .contacts-header,
-body.dark-mode .profile-header,
-body.dark-mode .settings-header,
-body.dark-mode .stories-header,
-body.dark-mode .saved-header,
-body.dark-mode .wallet-header {
-    border-bottom-color: #2a2c42;
-}
-
-body.dark-mode .menu-icon .line {
-    background-color: #fff;
-}
-
-body.dark-mode .archived-header h1,
-body.dark-mode .contacts-header h1,
-body.dark-mode .profile-header h1,
-body.dark-mode .settings-header h1,
-body.dark-mode .stories-header h1,
-body.dark-mode .saved-header h1,
-body.dark-mode .wallet-header h1 {
-    color: #fff;
-}
-
-body.dark-mode .archived-sidebar-menu,
-body.dark-mode .contacts-sidebar-menu,
-body.dark-mode .profile-sidebar-menu,
-body.dark-mode .settings-sidebar-menu,
-body.dark-mode .stories-sidebar-menu,
-body.dark-mode .saved-sidebar-menu,
-body.dark-mode .wallet-sidebar-menu,
-body.dark-mode .more-submenu {
-    background: #24263b;
-}
-
-body.dark-mode .menu-item {
-    color: #fff;
-}
-
-body.dark-mode .menu-item:hover {
-    background: #2a2c42;
-}
-
-body.dark-mode .menu-badge {
-    background: #3a3d5e;
-    color: #fff;
-}
-
-body.dark-mode .submenu-version {
-    border-top-color: #2a2c42;
-    color: #9a9ec0;
-}
-
-body.dark-mode .archived-content,
-body.dark-mode .contacts-list,
-body.dark-mode .profile-card,
-body.dark-mode .settings-content,
-body.dark-mode .stories-content,
-body.dark-mode .saved-content,
-body.dark-mode .wallet-content {
-    background: #24263b;
-}
-
-body.dark-mode .archived-item,
-body.dark-mode .contact-item,
-body.dark-mode .transaction-item {
-    border-bottom-color: #2a2c42;
-}
-
-body.dark-mode .archived-name,
-body.dark-mode .contact-name,
-body.dark-mode .transaction-name {
-    color: #fff;
-}
-
-body.dark-mode .archived-preview {
-    color: #9a9ec0;
-}
-
-body.dark-mode .settings-section {
-    border-bottom-color: #2a2c42;
-}
-
-body.dark-mode .settings-section h3,
-body.dark-mode .setting-item span {
-    color: #fff;
-}
-
-body.dark-mode .wallet-balance {
-    background: linear-gradient(135deg, #b83b2a, #d95b1a);
-}
-
-body.dark-mode .add-story-btn,
-body.dark-mode .add-contact-btn {
-    background: #4f8df3;
-}
-
-body.dark-mode .stories-empty h3,
-body.dark-mode .saved-empty h3 {
-    color: #fff;
-}
-
-body.dark-mode .stories-empty p,
-body.dark-mode .saved-empty p {
-    color: #9a9ec0;
-}
-
-/* ============================================
-   ЧАТЫ - ИСПРАВЛЕНИЕ ДЛЯ СВЕТЛОЙ ТЕМЫ
-   ============================================ */
-
-/* Фон чата */
-body.light-theme .telegram-container,
-body.light-theme .telegram-sidebar,
-body.light-theme .telegram-chat {
-    background: #ffffff !important;
-}
-
-/* Шапка чата, сайдбар, область ввода */
-body.light-theme .chat-header,
-body.light-theme .sidebar-header,
-body.light-theme .chat-input-area,
-body.light-theme .chat-menu-dropdown {
-    background: #f8f9fa !important;
-}
-
-/* Имя пользователя в чате и роль */
-body.light-theme .chat-user-name,
-body.light-theme .chat-user-role {
-    color: #212529 !important;
-}
-
-/* Сообщения отправленные (синие) */
-body.light-theme .message.sent .message-bubble {
-    background: #007AFF !important;
-    color: #ffffff !important;
-}
-
-/* Сообщения полученные (светло-серые) */
-body.light-theme .message.received .message-bubble {
-    background: #e9ecef !important;
-    color: #212529 !important;
-}
-
-/* Текст в полученных сообщениях */
-body.light-theme .message.received .message-text,
-body.light-theme .message.received .message-time {
-    color: #212529 !important;
-}
-
-/* Поле ввода сообщения */
-body.light-theme .message-input {
-    color: #212529 !important;
-}
-
-body.light-theme .message-input::placeholder {
-    color: #adb5bd !important;
-}
-
-/* Поиск в сайдбаре чатов */
-body.light-theme .sidebar-search input {
-    background: #e9ecef !important;
-    color: #212529 !important;
-}
-
-body.light-theme .sidebar-search input::placeholder {
-    color: #adb5bd !important;
-}
-
-/* Элементы списка чатов */
-body.light-theme .chat-item {
-    border-bottom-color: #dee2e6 !important;
-}
-
-body.light-theme .chat-item:hover {
-    background: #f8f9fa !important;
-}
-
-body.light-theme .chat-item.active {
-    background: rgba(217,91,26,0.1) !important;
-    border-left-color: #d95b1a !important;
-}
-
-/* Имя чата в списке */
-body.light-theme .chat-name {
-    color: #212529 !important;
-}
-
-/* Последнее сообщение и время в списке чатов */
-body.light-theme .chat-last-msg,
-body.light-theme .chat-time {
-    color: #6c757d !important;
-}
-
-/* Разделитель дат в чате */
-body.light-theme .date-divider span {
-    background: #e9ecef !important;
-    color: #6c757d !important;
-}
-
-/* Состояние "чат не выбран" и "нет чатов" */
-body.light-theme .no-chat-selected,
-body.light-theme .empty-chats {
-    color: #6c757d !important;
-}
-
-/* Аватары в чатах */
-body.light-theme .chat-avatar .avatar,
-body.light-theme .avatar-lg {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%) !important;
-    color: #ffffff !important;
-}
-
-/* Кнопка "Новый чат" */
-body.light-theme .new-chat-btn {
-    background: #d95b1a !important;
-}
-body.light-theme .new-chat-btn:hover {
-    background: #b83b2a !important;
-}
-
-/* Кнопка отправки сообщения */
-body.light-theme .send-btn {
-    background: #d95b1a !important;
-}
-body.light-theme .send-btn:hover {
-    background: #b83b2a !important;
-}
-
-/* Инструменты чата (скрепка, смайлик и т.д.) */
-body.light-theme .tool-btn {
-    color: #6c757d !important;
-}
-body.light-theme .tool-btn:hover {
-    background: #e9ecef !important;
-}
-
-/* Поле ввода */
-body.light-theme .input-field {
-    background: #f8f9fa !important;
-    border: 1px solid #ced4da !important;
-}
-
-/* Контекстное меню сообщения */
-body.light-theme .message-context-menu {
-    background: #ffffff !important;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.15) !important;
-}
-body.light-theme .message-context-menu .context-item {
-    color: #212529 !important;
-}
-body.light-theme .message-context-menu .context-item:hover {
-    background: #f8f9fa !important;
-}
-body.light-theme .message-context-menu .context-item.delete {
-    color: #dc3545 !important;
-}
-
-/* ============================================
-   ЖАЛОБА (complaint.html) - ИСПРАВЛЕНИЕ ДЛЯ СВЕТЛОЙ ТЕМЫ
-   ============================================ */
-
-/* Информационный блок на странице жалобы - ВЕСЬ ТЕКСТ БЕЛЫМ */
-body.light-theme .warning-banner {
-    background: #d95b1a !important;
-    border-left-color: #ffffff !important;
-}
-
-body.light-theme .warning-banner .warning-icon {
-    color: #ffffff !important;
-}
-
-body.light-theme .warning-banner .warning-text h3,
-body.light-theme .warning-banner .warning-text p,
-body.light-theme .warning-banner .warning-text span,
-body.light-theme .warning-banner .warning-text div {
-    color: #ffffff !important;
-}
-
-/* Карточка жалобы и чекбокс */
-body.light-theme .complaint-card {
-    background: #ffffff !important;
-    border: 1px solid #dee2e6 !important;
-}
-
-body.light-theme .complaint-card .form-check {
-    background: #f8f9fa !important;
-    border: 1px solid #dee2e6 !important;
-}
-
-body.light-theme .complaint-card .form-check label {
-    color: #212529 !important;
-}
-
-body.light-theme .complaint-card .form-check .form-check-input {
-    accent-color: #d95b1a !important;
-}
-
-/* ============================================
-   ЖАЛОБА (complaint.html) - ПРИНУДИТЕЛЬНЫЕ ИСПРАВЛЕНИЯ
-   ============================================ */
-
-/* Блок "Что происходит после отправки жалобы?" - info-card */
-body.light-theme .info-card {
-    background: #d95b1a !important;
-    border-radius: 20px !important;
-    border: 1px solid #dee2e6 !important;
-}
-
-body.light-theme .info-card h3,
-body.light-theme .info-card ul,
-body.light-theme .info-card li,
-body.light-theme .info-card p {
-    color: #ffffff !important;
-}
-
-
-/* ============================================
-   ОТКЛЮЧЕНИЕ АНИМАЦИЙ
-   ============================================ */
-body.no-animations * {
-    transition: none !important;
-    animation: none !important;
-}
-/* ============================================
-   ДОПОЛНИТЕЛЬНЫЕ ИСПРАВЛЕНИЯ ДЛЯ СВЕТЛОЙ ТЕМЫ
-   ============================================ */
-
-/* 1. Статистика посещаемости (attendance-list.html) - текст должен быть белым */
-body.light-theme .stats-summary .stat-item .stat-count {
-    color: #ffffff !important;
-}
-
-/* 2. Шапка сайта - валюта и текст пользователя */
-body.light-theme .user-currencies .currency-value {
-    color: #FFC619 !important;
-}
-
-/* 3. События (events.html) - ВЕСЬ ТЕКСТ БЕЛЫМ */
-body.light-theme .event-date-box .event-day,
-body.light-theme .event-date-box .event-month,
-body.light-theme .event-title,
-body.light-theme .event-description,
-body.light-theme .event-datetime,
-body.light-theme .event-location,
-body.light-theme .event-type {
-    color: #ffffff !important;
-}
-body.light-theme .event-date-box {
-    background: #d95b1a !important;
-}
-body.light-theme .event-card {
-    background: #d95b1a !important;
-}
-body.light-theme .group-badge {
-    background: rgba(255,255,255,0.2) !important;
-    color: #ffffff !important;
-}
-
-/* 4. Материалы (materials.html) - карточки материалов */
-body.light-theme .material-card {
-    background: #d95b1a !important;
-}
-body.light-theme .material-card .material-title,
-body.light-theme .material-card .subject-tag,
-body.light-theme .material-card .material-description,
-body.light-theme .material-card .material-meta {
-    color: #ffffff !important;
-}
-body.light-theme .material-card .subject-tag {
-    background: rgba(255,255,255,0.2) !important;
-}
-body.light-theme .material-card .btn-download {
-    background: rgba(255,255,255,0.2) !important;
-    color: #ffffff !important;
-}
-
-/* 5. Награды (rewards.html) - ВЕСЬ ТЕКСТ БЕЛЫМ */
-/* УЛЬТРА-СИЛЬНЫЙ вариант - любой текст внутри stat-card становится белым */
-body.light-theme .rewards-container .stats-summary .stat-card,
-body.light-theme .rewards-container .stats-summary .stat-card .stat-icon,
-body.light-theme .rewards-container .stats-summary .stat-card .stat-info,
-body.light-theme .rewards-container .stats-summary .stat-card .stat-value,
-body.light-theme .rewards-container .stats-summary .stat-card .stat-label {
-    background: linear-gradient(135deg, #b83b2a 0%, #d95b1a 48.58%, #e67e22 101.38%) !important;
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-}
-
-/* 6. Экзамены (exams.html) */
-body.light-theme .exams-container .empty-state {
-    color: #6c757d !important;
-}
-
-/* 7. Обращения (appeal.html) - ВЕСЬ ТЕКСТ СОВЕТОВ БЕЛЫМ */
-body.light-theme .appeal-container .form-tips,
-body.light-theme .appeal-container .form-tips h4,
-body.light-theme .appeal-container .form-tips ul,
-body.light-theme .appeal-container .form-tips li,
-body.light-theme .appeal-container .form-tips p,
-body.light-theme .appeal-container .form-tips span {
-    color: #ffffff !important;
-}
-body.light-theme .appeal-container .form-tips {
-    background: #d95b1a !important;
-    border: none !important;
-}
-
-/* 8. Жалоба (complaint.html) */
-body.light-theme .complaint-container .warning-banner {
-    background: #f8f9fa !important;
-}
-body.light-theme .complaint-container .warning-text h3,
-body.light-theme .complaint-container .warning-text p {
-    color: #212529 !important;
-}
-body.light-theme .complaint-container .form-check label {
-    color: #212529 !important;
-}
-
-/* 9. Чаты (telegram.html) */
-body.light-theme .telegram-container .chat-user-name,
-body.light-theme .telegram-container .chat-user-role {
-    color: #212529 !important;
-}
-body.light-theme .telegram-container .message.received .message-bubble {
-    background: #e9ecef !important;
-    color: #212529 !important;
-}
-body.light-theme .telegram-container .message.received .message-text,
-body.light-theme .telegram-container .message.received .message-time {
-    color: #212529 !important;
-}
-body.light-theme .telegram-container .no-chat-selected,
-body.light-theme .telegram-container .empty-chats {
-    color: #6c757d !important;
-}
-
-/* Жалоба (complaint.html) - ВЕСЬ ТЕКСТ РЕКОМЕНДАЦИЙ И ИНФОРМАЦИИ БЕЛЫМ, КРОМЕ ЧЕКБОКСА */
-body.light-theme .complaint-container .warning-banner,
-body.light-theme .complaint-container .warning-text h3,
-body.light-theme .complaint-container .warning-text p,
-body.light-theme .complaint-container .form-tips,
-body.light-theme .complaint-container .form-tips h4,
-body.light-theme .complaint-container .form-tips ul,
-body.light-theme .complaint-container .form-tips li,
-body.light-theme .complaint-container .info-card,
-body.light-theme .complaint-container .info-card h3,
-body.light-theme .complaint-container .info-card ul,
-body.light-theme .complaint-container .info-card li,
-body.light-theme .complaint-container .char-counter {
-    color: #ffffff !important;
-}
-
-/* Текст чекбокса - ЧЕРНЫМ */
-body.light-theme .complaint-container .form-check label {
-    color: #212529 !important;
-}
-
-body.light-theme .complaint-container .warning-banner {
-    background: #d95b1a !important;
-    border-left-color: #ffffff !important;
-}
-body.light-theme .complaint-container .form-tips {
-    background: #d95b1a !important;
-}
-body.light-theme .complaint-container .info-card {
-    background: #d95b1a !important;
-}
-body.light-theme .complaint-container .form-check {
-    background: rgba(255,255,255,0.2) !important;
-}
-
-/* Отзывы (review.html) - ВЕСЬ ТЕКСТ БЕЛЫМ */
-body.light-theme .review-container .reward-banner,
-body.light-theme .review-container .reward-text h3,
-body.light-theme .review-container .reward-text p,
-body.light-theme .review-container .reward-text strong,
-body.light-theme .review-container .form-tips,
-body.light-theme .review-container .form-tips h4,
-body.light-theme .review-container .form-tips ul,
-body.light-theme .review-container .form-tips li,
-body.light-theme .review-container .form-group label,
-body.light-theme .review-container .form-text,
-body.light-theme .review-container .char-counter {
-    color: #ffffff !important;
-}
-body.light-theme .review-container .reward-banner {
-    background: #d95b1a !important;
-}
-body.light-theme .review-container .form-tips {
-    background: #d95b1a !important;
-}
-/* Расписание (schedule.html) - день недели темный, ячейки с парами светлые */
-body.light-theme .schedule-container .page-title,
-body.light-theme .schedule-container .group-info,
-body.light-theme .schedule-container .day-name,
-body.light-theme .schedule-container .day-date,
-body.light-theme .schedule-container .pair-time,
-body.light-theme .schedule-container .pair-subject,
-body.light-theme .schedule-container .pair-professor,
-body.light-theme .schedule-container .pair-group,
-body.light-theme .schedule-container .pair-classroom,
-body.light-theme .schedule-container .empty-pairs,
-body.light-theme .schedule-container .loading {
-    color: #ffffff !important;
-}
-
-/* Заголовок дня недели - темный фон, белый текст */
-body.light-theme .schedule-container .day-header {
-    background: #b83b2a !important;
-}
-
-/* Фон всей недели - светлый (ближе к белому) */
-body.light-theme .schedule-container .schedule-week {
-    background: #f5f5f5 !important;
-}
-
-/* Фон колонки дня - светлый */
-body.light-theme .schedule-container .day-column {
-    background: #ffffff !important;
-}
-
-/* Ячейка с парой - светлый фон, темный текст для контраста */
-body.light-theme .schedule-container .pair-card {
-    background: #ffffff !important;
-    border-bottom-color: #e0e0e0 !important;
-}
-body.light-theme .schedule-container .pair-card:hover {
-    background: #f0f0f0 !important;
-}
-
-/* Текст внутри пары - темный (чтобы читался на светлом фоне) */
-body.light-theme .schedule-container .pair-time,
-body.light-theme .schedule-container .pair-subject,
-body.light-theme .schedule-container .pair-professor,
-body.light-theme .schedule-container .pair-group,
-body.light-theme .schedule-container .pair-classroom {
-    color: #212529 !important;
-}
-
-/* Пустые пары */
-body.light-theme .schedule-container .empty-pairs {
-    color: #adb5bd !important;
-}
-
-/* Кнопки навигации */
-body.light-theme .nav-button {
-    background: #b83b2a !important;
-    border-color: #ffffff !important;
-    color: #ffffff !important;
-}
-body.light-theme .nav-button:hover {
-    background: #8b2a1e !important;
-}
-body.light-theme .go-to-today-btn {
-    background: #b83b2a !important;
-    border-color: #ffffff !important;
-    color: #ffffff !important;
-}
-body.light-theme .go-to-today-btn:hover {
-    background: #8b2a1e !important;
-}
-
-body.light-theme .user-currencies .currency-value {
-    color: #212529 !important;
-}
-
-/* Кнопки - черный текст */
-body.light-theme .select-all-btn {
-    color: #212529 !important;
-    background: #e9ecef !important;
-}
-
-/* Названия групп и бейджи - белый текст */
-body.light-theme .group-checkbox-item label,
-body.light-theme .group-checkbox-item .group-badge,
-body.light-theme .selected-count {
-    color: #ffffff !important;
-}
-
-/* Фон контейнера с группами */
-body.light-theme .groups-selection {
-    background: #808080 !important;
-}
-
-body.light-theme .leaderboard-stats span,
-body.light-theme .leaderboard-stats div,
-body.light-theme .leaderboard-stats .stat-value,
-body.light-theme .leaderboard-stats .stat-label {
-    color: #ffffff !important;
 }
